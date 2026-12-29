@@ -1,0 +1,1503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102B46">
+<title>LITRIYODO | Transformative and Innovative Youth Development</title>
+
+<style>
+:root{
+  --navy:#102B46;
+  --navy-dark:#091B30;
+  --navy-light:#183C5B;
+  --teal:#12A6A0;
+  --teal-dark:#087F7A;
+  --teal-light:#DDF5F2;
+  --white:#FFFFFF;
+  --offwhite:#F5F8FA;
+  --text:#263747;
+  --muted:#687989;
+  --border:#DFE7ED;
+  --shadow:0 12px 35px rgba(10,35,58,.09);
+  --transition:all .35s ease;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+
+body{
+  font-family:Cambria,Georgia,serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+button,input,textarea,select{font-family:inherit}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{cursor:pointer}
+.container{width:min(1180px,92%);margin:auto}
+
+.section{padding:95px 0}
+.section-light{background:var(--offwhite)}
+.section-heading{max-width:720px;margin-bottom:48px}
+.section-heading.center{text-align:center;margin-left:auto;margin-right:auto}
+.eyebrow{
+  display:inline-block;
+  color:var(--teal-dark);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:12px;
+}
+.section-heading h2{
+  color:var(--navy);
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.2;
+  margin-bottom:17px;
+}
+.section-heading p{color:var(--muted);font-size:17px}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  padding:13px 25px;
+  border-radius:4px;
+  border:1px solid transparent;
+  font-weight:bold;
+  font-size:15px;
+  transition:var(--transition);
+}
+.btn-primary{background:var(--teal);color:white}
+.btn-primary:hover{background:var(--teal-dark);transform:translateY(-3px)}
+.btn-outline{border-color:rgba(255,255,255,.8);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+.btn-dark{background:var(--navy);color:white}
+.btn-dark:hover{background:var(--teal-dark);transform:translateY(-3px)}
+
+.reveal{
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:white;
+  box-shadow:0 3px 20px rgba(0,0,0,.07);
+}
+
+.header-main{
+  min-height:85px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.brand img{width:65px;height:65px;object-fit:contain}
+.brand-text h1{
+  font-size:23px;
+  color:var(--navy);
+  line-height:1.15;
+  letter-spacing:.5px;
+}
+.brand-text p{
+  color:var(--teal-dark);
+  font-size:12px;
+  font-style:italic;
+  line-height:1.4;
+}
+
+.header-actions{display:flex;align-items:center;gap:12px}
+.language-button{
+  border:1px solid var(--border);
+  background:white;
+  color:var(--navy);
+  border-radius:4px;
+  padding:9px 13px;
+  font-weight:bold;
+}
+.language-button:hover{border-color:var(--teal);color:var(--teal-dark)}
+.menu-toggle{
+  display:none;
+  border:0;
+  background:var(--navy);
+  color:white;
+  width:43px;
+  height:43px;
+  border-radius:4px;
+  font-size:23px;
+}
+
+/* NAVIGATION */
+.nav-wrap{
+  background:var(--navy);
+  position:relative;
+}
+.main-nav{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.nav-item{position:relative}
+.nav-link{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  color:#fff;
+  padding:15px 13px;
+  font-size:14px;
+  font-weight:bold;
+  white-space:nowrap;
+  transition:var(--transition);
+}
+.nav-link:hover,.nav-item:hover>.nav-link{
+  color:#70DED5;
+  background:rgba(255,255,255,.06);
+}
+.dropdown{
+  position:absolute;
+  top:100%;
+  left:0;
+  width:245px;
+  background:white;
+  box-shadow:var(--shadow);
+  border-top:3px solid var(--teal);
+  padding:8px 0;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(12px);
+  transition:var(--transition);
+  z-index:100;
+}
+.nav-item:hover .dropdown,
+.nav-item:focus-within .dropdown,
+.nav-item.open .dropdown{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+.dropdown a{
+  display:block;
+  padding:10px 17px;
+  color:var(--navy);
+  font-size:14px;
+  transition:var(--transition);
+}
+.dropdown a:hover{
+  color:var(--teal-dark);
+  background:var(--teal-light);
+  padding-left:23px;
+}
+.dropdown-toggle{
+  background:none;
+  border:0;
+  color:inherit;
+  font:inherit;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.arrow{font-size:11px;transition:transform .3s}
+.nav-item.open .arrow{transform:rotate(180deg)}
+
+/* HERO */
+.hero{
+  height:min(650px,75vh);
+  min-height:500px;
+  position:relative;
+  overflow:hidden;
+  background:var(--navy);
+}
+.hero-slide{
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  opacity:0;
+  transition:opacity 1.3s ease;
+  display:flex;
+  align-items:center;
+}
+.hero-slide.active{opacity:1}
+.hero-slide:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(5,23,42,.91),rgba(5,23,42,.58),rgba(5,23,42,.18));
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  color:white;
+  max-width:760px;
+  width:min(1180px,92%);
+  margin:auto;
+  padding:35px 0;
+  animation:heroEnter .9s ease;
+}
+.hero-content .eyebrow{color:#70DED5}
+.hero-content h2{
+  font-size:clamp(38px,6vw,65px);
+  line-height:1.12;
+  margin-bottom:22px;
+  max-width:760px;
+}
+.hero-content p{
+  font-size:19px;
+  max-width:650px;
+  color:#E5EDF4;
+  margin-bottom:30px;
+}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
+.hero-controls{
+  position:absolute;
+  bottom:25px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  gap:10px;
+  z-index:5;
+}
+.hero-dot{
+  border:0;
+  width:10px;height:10px;
+  border-radius:50%;
+  background:rgba(255,255,255,.5);
+  transition:var(--transition);
+}
+.hero-dot.active{background:var(--teal);width:30px;border-radius:10px}
+@keyframes heroEnter{
+  from{opacity:0;transform:translateY(18px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ABOUT */
+.about-section{
+  background:
+    radial-gradient(circle at 10% 15%,rgba(18,166,160,.07) 0 2px,transparent 3px),
+    radial-gradient(circle at 90% 85%,rgba(16,43,70,.05) 0 2px,transparent 3px),
+    #fff;
+  background-size:35px 35px;
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+.about-image{position:relative;padding:0 20px 20px 0}
+.about-image img{
+  width:100%;
+  height:430px;
+  object-fit:cover;
+  border-radius:4px;
+}
+.about-image:after{
+  content:"";
+  position:absolute;
+  width:65%;
+  height:65%;
+  right:0;
+  bottom:0;
+  border-right:7px solid var(--teal);
+  border-bottom:7px solid var(--teal);
+  z-index:-1;
+}
+.about-content h2{
+  color:var(--navy);
+  font-size:clamp(30px,4vw,42px);
+  line-height:1.2;
+  margin-bottom:20px;
+}
+.about-content p{color:var(--muted);margin-bottom:16px;font-size:17px}
+
+/* WHAT WE DO */
+.focus-section{background:#F5F8FA}
+.focus-intro{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:30px;
+  margin-bottom:42px;
+}
+.focus-intro .section-heading{margin:0}
+.focus-list{
+  border-top:1px solid #CBD7E0;
+}
+.focus-item{
+  display:grid;
+  grid-template-columns:100px 1fr 50px;
+  gap:25px;
+  align-items:start;
+  padding:30px 10px;
+  border-bottom:1px solid #CBD7E0;
+  transition:var(--transition);
+}
+.focus-item:hover{
+  background:white;
+  padding-left:22px;
+  padding-right:22px;
+}
+.focus-number{
+  color:var(--teal-dark);
+  font-size:37px;
+  line-height:1;
+  font-weight:bold;
+}
+.focus-main h3{
+  color:var(--navy);
+  font-size:25px;
+  margin-bottom:8px;
+}
+.focus-summary{
+  color:var(--muted);
+  max-width:760px;
+  font-size:16px;
+}
+.focus-details{
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transition:max-height .55s ease,opacity .4s ease,margin .4s ease;
+}
+.focus-item.expanded .focus-details{
+  max-height:350px;
+  opacity:1;
+  margin-top:15px;
+}
+.focus-details p{color:#526575;margin-bottom:10px}
+.focus-details ul{
+  padding-left:20px;
+  color:#526575;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:5px 25px;
+}
+.expand-btn{
+  border:1px solid var(--teal);
+  background:transparent;
+  color:var(--teal-dark);
+  border-radius:50%;
+  width:43px;height:43px;
+  font-size:22px;
+  transition:var(--transition);
+}
+.expand-btn:hover,.focus-item.expanded .expand-btn{
+  background:var(--teal);
+  color:white;
+  transform:rotate(45deg);
+}
+
+/* IMPACT */
+.impact-section{
+  min-height:430px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  background:
+    linear-gradient(rgba(7,29,50,.88),rgba(7,29,50,.91)),
+    url("images/impact-background.jpg") center/cover no-repeat;
+  color:white;
+}
+.impact-content{width:100%;padding:85px 0}
+.impact-heading{text-align:center;max-width:760px;margin:0 auto 48px}
+.impact-heading .eyebrow{color:#70DED5}
+.impact-heading h2{
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.2;
+  margin-bottom:13px;
+}
+.impact-heading p{color:#D6E2EC;font-size:17px}
+.impact-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(255,255,255,.23);
+  border-bottom:1px solid rgba(255,255,255,.23);
+}
+.impact-stat{
+  text-align:center;
+  padding:30px 15px;
+  border-right:1px solid rgba(255,255,255,.2);
+}
+.impact-stat:last-child{border-right:0}
+.impact-number{
+  font-size:clamp(38px,5vw,55px);
+  font-weight:bold;
+  line-height:1.2;
+  color:#70DED5;
+  display:block;
+  margin-bottom:8px;
+}
+.impact-label{font-size:16px;color:white}
+
+/* PROGRAMME HIGHLIGHTS */
+.programme-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+.programme-card{
+  min-height:280px;
+  position:relative;
+  overflow:hidden;
+  border-radius:4px;
+  background:var(--navy);
+  color:white;
+}
+.programme-card img{
+  width:100%;
+  height:100%;
+  min-height:280px;
+  object-fit:cover;
+  position:absolute;
+  inset:0;
+  transition:transform .7s ease;
+}
+.programme-card:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(5,22,40,.94),rgba(5,22,40,.05));
+}
+.programme-card:hover img{transform:scale(1.08)}
+.programme-card-content{
+  position:absolute;
+  z-index:2;
+  bottom:0;
+  padding:22px;
+}
+.programme-card h3{font-size:21px;margin-bottom:7px}
+.programme-card p{font-size:14px;color:#E0E8EF}
+
+/* VISION MISSION */
+.vm-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+.vm-card{
+  background:white;
+  border:1px solid var(--border);
+  padding:35px;
+  border-top:4px solid var(--teal);
+  box-shadow:var(--shadow);
+}
+.vm-card h3{color:var(--navy);font-size:25px;margin-bottom:13px}
+.vm-card p{color:var(--muted);font-size:17px}
+
+/* STRATEGIC PRIORITIES */
+.priority-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.priority-card{
+  background:white;
+  padding:25px;
+  border:1px solid var(--border);
+  transition:var(--transition);
+}
+.priority-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--teal);
+  box-shadow:var(--shadow);
+}
+.priority-card span{
+  font-size:30px;
+  font-weight:bold;
+  color:var(--teal);
+}
+.priority-card h3{color:var(--navy);font-size:20px;margin:10px 0}
+.priority-card p{color:var(--muted);font-size:15px}
+
+/* STORIES */
+.story-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.story-card{
+  background:white;
+  border:1px solid var(--border);
+  overflow:hidden;
+  transition:var(--transition);
+}
+.story-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.story-card img{width:100%;height:220px;object-fit:cover}
+.story-content{padding:23px}
+.story-content h3{color:var(--navy);font-size:21px;margin-bottom:10px}
+.story-content p{color:var(--muted);font-size:15px}
+
+/* WORK WITH US */
+.work-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.work-card{
+  background:var(--navy);
+  color:white;
+  padding:32px 27px;
+  border-bottom:4px solid var(--teal);
+  transition:var(--transition);
+}
+.work-card:hover{transform:translateY(-7px);background:var(--navy-light)}
+.work-card h3{font-size:23px;margin-bottom:12px}
+.work-card p{color:#D6E1EA;margin-bottom:20px}
+.work-card a{color:#70DED5;font-weight:bold}
+
+/* GOVERNANCE */
+.governance-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+.governance-image img{
+  height:370px;
+  width:100%;
+  object-fit:cover;
+}
+.governance-content h2{
+  font-size:37px;
+  color:var(--navy);
+  margin-bottom:15px;
+}
+.governance-content p{color:var(--muted);margin-bottom:18px}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:40px;
+}
+.contact-info{
+  background:var(--navy);
+  color:white;
+  padding:35px;
+}
+.contact-info h3{font-size:27px;margin-bottom:18px}
+.contact-info p{color:#D7E3EC;margin-bottom:16px}
+.contact-form{
+  padding:30px;
+  border:1px solid var(--border);
+  background:white;
+}
+.form-group{margin-bottom:17px}
+.form-group label{display:block;font-weight:bold;color:var(--navy);margin-bottom:6px}
+.form-group input,.form-group textarea{
+  width:100%;
+  padding:13px;
+  border:1px solid #D6E0E7;
+  border-radius:3px;
+  font-size:15px;
+  outline:none;
+}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--teal)}
+.form-group textarea{height:125px;resize:vertical}
+
+/* FOOTER */
+footer{background:var(--navy-dark);color:white;padding:65px 0 20px}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:35px;
+  margin-bottom:45px;
+}
+.footer-brand img{width:75px;margin-bottom:15px}
+.footer-brand p{color:#B9C9D6;font-size:15px}
+.footer-column h3{font-size:18px;margin-bottom:17px;color:#70DED5}
+.footer-column a{
+  display:block;
+  color:#C4D1DC;
+  margin-bottom:8px;
+  font-size:14px;
+}
+.footer-column a:hover{color:#70DED5}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);
+  padding-top:20px;
+  text-align:center;
+  color:#9FB0BF;
+  font-size:13px;
+}
+.back-top{
+  position:fixed;
+  bottom:22px;
+  right:22px;
+  width:45px;
+  height:45px;
+  background:var(--teal);
+  color:white;
+  border:0;
+  border-radius:50%;
+  font-size:20px;
+  z-index:500;
+  opacity:0;
+  pointer-events:none;
+  transition:var(--transition);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* MOBILE */
+@media(max-width:1050px){
+  .nav-link{padding:14px 9px;font-size:13px}
+  .programme-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:800px){
+  .section{padding:70px 0}
+  .header-main{min-height:75px}
+  .brand img{width:53px;height:53px}
+  .brand-text h1{font-size:19px}
+  .brand-text p{font-size:10px}
+  .menu-toggle{display:block}
+  .nav-wrap{display:none}
+  .nav-wrap.show{display:block}
+  .main-nav{
+    display:block;
+    padding:8px 0 15px;
+    max-height:75vh;
+    overflow-y:auto;
+  }
+  .nav-item{border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-link{padding:12px 15px;justify-content:space-between;font-size:15px}
+  .dropdown{
+    position:static;
+    width:100%;
+    display:none;
+    opacity:1;
+    visibility:visible;
+    transform:none;
+    box-shadow:none;
+    border-top:0;
+    background:#183C5B;
+    padding:0;
+  }
+  .nav-item.open .dropdown{display:block}
+  .dropdown a{color:white;padding:10px 25px}
+  .dropdown a:hover{background:#20506E;color:#70DED5;padding-left:32px}
+  .hero{height:570px;min-height:470px}
+  .hero-content h2{font-size:43px}
+  .about-grid,.governance-grid,.contact-grid{grid-template-columns:1fr}
+  .about-image img{height:340px}
+  .focus-intro{display:block}
+  .focus-item{grid-template-columns:65px 1fr 42px;gap:13px}
+  .focus-number{font-size:29px}
+  .focus-main h3{font-size:21px}
+  .impact-grid{grid-template-columns:repeat(2,1fr)}
+  .impact-stat:nth-child(2){border-right:0}
+  .impact-stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.2)}
+  .priority-grid{grid-template-columns:repeat(2,1fr)}
+  .story-grid,.work-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .brand-text h1{font-size:17px}
+  .header-actions{gap:7px}
+  .language-button{padding:8px;font-size:12px}
+  .hero{height:560px}
+  .hero-content h2{font-size:37px}
+  .hero-content p{font-size:16px}
+  .hero-buttons{gap:9px}
+  .btn{padding:11px 16px;font-size:13px}
+  .focus-item{grid-template-columns:42px 1fr 38px;gap:9px;padding:24px 2px}
+  .focus-number{font-size:24px}
+  .focus-main h3{font-size:19px}
+  .focus-summary{font-size:14px}
+  .focus-details ul{grid-template-columns:1fr}
+  .expand-btn{width:36px;height:36px;font-size:19px}
+  .programme-grid,.priority-grid,.story-grid,.work-grid{grid-template-columns:1fr}
+  .vm-grid{grid-template-columns:1fr}
+  .vm-card{padding:25px}
+  .footer-grid{grid-template-columns:1fr}
+  .impact-stat{padding:23px 8px}
+  .impact-number{font-size:39px}
+  .impact-label{font-size:13px}
+  .contact-info,.contact-form{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container header-main">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="LITRIYODO Logo">
+      <div class="brand-text">
+        <h1>LITRIYODO</h1>
+        <p>Rooted in Education, Rising Through Opportunities</p>
+      </div>
+    </a>
+
+    <div class="header-actions">
+      <button class="language-button" id="languageBtn" onclick="toggleLanguage()">CHICHEWA</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </div>
+
+  <div class="nav-wrap" id="navWrap">
+    <nav class="container main-nav">
+
+      <div class="nav-item">
+        <a class="nav-link" href="index.html" data-en="Home" data-ny="Poyambira">Home</a>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="about.html" data-en="About LITRIYODO" data-ny="Za LITRIYODO">About LITRIYODO</a>
+        <div class="dropdown">
+          <a href="about.html#who">Who We Are</a>
+          <a href="about.html#history">Our History</a>
+          <a href="about.html#vision">Vision & Mission</a>
+          <a href="about.html#values">Our Values</a>
+          <a href="about.html#approach">Our Approach</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="programmes.html" data-en="Our Programmes" data-ny="Mapulogalamu Athu">Our Programmes</a>
+        <div class="dropdown">
+          <a href="programmes.html#education">Education</a>
+          <a href="programmes.html#agriculture">Agriculture & Environment</a>
+          <a href="programmes.html#health">Health</a>
+          <a href="programmes.html#justice">Primary Justice</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="projects.html" data-en="Projects & Impact" data-ny="Ntchito ndi Zotsatira">Projects & Impact</a>
+        <div class="dropdown">
+          <a href="projects.html">Our Projects</a>
+          <a href="impact.html">Our Impact</a>
+          <a href="news.html">Community Stories</a>
+          <a href="news.html">Latest News</a>
+          <a href="news.html">News & Publications</a>
+          <a href="resources.html">Reports & Updates</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="leadership.html" data-en="Leadership" data-ny="Atsogoleri">Leadership</a>
+        <div class="dropdown">
+          <a href="leadership.html#board">Board of Directors</a>
+          <a href="leadership.html#executive">Executive Leadership</a>
+          <a href="leadership.html#structure">Governance Structure</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="membership.html" data-en="Membership" data-ny="Umembala">Membership</a>
+        <div class="dropdown">
+          <a href="membership.html#overview">Membership Overview</a>
+          <a href="membership.html#categories">Membership Categories</a>
+          <a href="membership.html#benefits">Membership Benefits</a>
+          <a href="membership.html#join">Become a Member</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link dropdown-toggle" type="button" aria-expanded="false">
+          <span data-en="Work With Us" data-ny="Gwirani Ntchito Nafe">Work With Us</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="dropdown">
+          <a href="volunteer.html">Volunteer With Us</a>
+          <a href="partnerships.html">Partner With Us</a>
+          <a href="partnerships.html#support">Support Our Work</a>
+          <a href="volunteer.html#opportunities">Opportunities</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="resources.html" data-en="Governance" data-ny="Ulamuliro">Governance</a>
+        <div class="dropdown">
+          <a href="resources.html#constitution">Constitution</a>
+          <a href="resources.html#policies">Policies & Guidelines</a>
+          <a href="resources.html#reports">Annual Reports</a>
+          <a href="resources.html#documents">Organisational Documents</a>
+          <a href="resources.html#accountability">Accountability</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a class="nav-link" href="contact.html" data-en="Contact Us" data-ny="Lumikizanani Nafe">Contact Us</a>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SLIDESHOW -->
+<section class="hero" id="home">
+
+  <div class="hero-slide active" style="background-image:url('images/hero-1.jpg')">
+    <div class="hero-content">
+      <span class="eyebrow" data-en="Transforming Communities" data-ny="Kusintha Miyoyo ya Anthu">Transforming Communities</span>
+      <h2 data-en="Rooted in Education, Rising Through Opportunities" data-ny="Ozika Mizu mu Maphunziro, Kukula Kupyolera mu Mwayi">
+        Rooted in Education, Rising Through Opportunities
+      </h2>
+      <p data-en="We empower communities through education-centred development, sustainable livelihoods, improved health and access to primary justice." data-ny="Timathandiza madera kudzera mu maphunziro, njira zokhazikika zopezera ndalama, thanzi labwino komanso chilungamo choyambirira.">
+        We empower communities through education-centred development, sustainable livelihoods, improved health and access to primary justice.
+      </p>
+      <div class="hero-buttons">
+        <a href="about.html" class="btn btn-primary" data-en="Discover Our Organisation" data-ny="Dziwani za Bungwe Lathu">Discover Our Organisation</a>
+        <a href="programmes.html" class="btn btn-outline" data-en="Explore Our Programmes" data-ny="Onani Mapulogalamu Athu">Explore Our Programmes</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image:url('images/hero-2.jpg')">
+    <div class="hero-content">
+      <span class="eyebrow">Education & Opportunity</span>
+      <h2 data-en="Building Knowledge. Unlocking Potential." data-ny="Kumanga Chidziwitso ndi Kutsegula Mwayi">Building Knowledge. Unlocking Potential.</h2>
+      <p data-en="Supporting learning, digital literacy, reading culture and skills development for a brighter future." data-ny="Kuthandiza maphunziro, luso la makompyuta, kuwerenga ndi chitukuko cha maluso kuti tsogolo likhale labwino.">Supporting learning, digital literacy, reading culture and skills development for a brighter future.</p>
+      <div class="hero-buttons">
+        <a href="programmes.html#education" class="btn btn-primary">Our Education Work</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image:url('images/hero-3.jpg')">
+    <div class="hero-content">
+      <span class="eyebrow">Sustainable Livelihoods</span>
+      <h2 data-en="Empowering Youth. Sustaining Communities." data-ny="Kulimbikitsa Achinyamata ndi Madera">Empowering Youth. Sustaining Communities.</h2>
+      <p data-en="Promoting sustainable agriculture, environmental responsibility and opportunities for young people." data-ny="Kulimbikitsa ulimi wokhazikika, kusamalira chilengedwe ndi mwayi kwa achinyamata.">Promoting sustainable agriculture, environmental responsibility and opportunities for young people.</p>
+      <div class="hero-buttons">
+        <a href="programmes.html#agriculture" class="btn btn-primary">Discover More</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image:url('images/hero-4.jpg')">
+    <div class="hero-content">
+      <span class="eyebrow">Health & Wellbeing</span>
+      <h2 data-en="Healthy Communities. Stronger Futures." data-ny="Madera Athanzi, Tsogolo Lolimba">Healthy Communities. Stronger Futures.</h2>
+      <p data-en="Encouraging health awareness, prevention, hygiene and psychosocial wellbeing." data-ny="Kulimbikitsa chidziwitso cha zaumoyo, kupewa matenda, ukhondo ndi chisamaliro cha maganizo.">Encouraging health awareness, prevention, hygiene and psychosocial wellbeing.</p>
+      <div class="hero-buttons">
+        <a href="programmes.html#health" class="btn btn-primary">Our Health Work</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image:url('images/hero-5.jpg')">
+    <div class="hero-content">
+      <span class="eyebrow">Rights & Justice</span>
+      <h2 data-en="Promoting Awareness. Strengthening Access to Justice." data-ny="Kulimbikitsa Chidziwitso ndi Chilungamo">Promoting Awareness. Strengthening Access to Justice.</h2>
+      <p data-en="Supporting communities with legal literacy, human rights awareness and child protection education." data-ny="Kuthandiza anthu kudzera mu chidziwitso cha malamulo, ufulu wa anthu ndi chitetezo cha ana.">Supporting communities with legal literacy, human rights awareness and child protection education.</p>
+      <div class="hero-buttons">
+        <a href="programmes.html#justice" class="btn btn-primary">Explore Primary Justice</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-controls" id="heroControls"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="container about-grid">
+    <div class="about-image reveal">
+      <img src="images/about.jpg" alt="LITRIYODO community development">
+    </div>
+    <div class="about-content reveal">
+      <span class="eyebrow" data-en="Who We Are" data-ny="Ndife Ndani">Who We Are</span>
+      <h2 data-en="Driving Community Transformation Through Education" data-ny="Kusintha Madera Kudzera mu Maphunziro">Driving Community Transformation Through Education</h2>
+      <p data-en="Lisan jala Transformative and Innovative Youth Development Organisation (LITRIYODO) is a community-focused organisation established in 2020 in Zomba District, Malawi." data-ny="Lisan jala Transformative and Innovative Youth Development Organisation (LITRIYODO) ndi bungwe loyang'ana pa chitukuko cha madera lomwe linakhazikitsidwa mu 2020 m'boma la Zomba, Malawi.">Lisan jala Transformative and Innovative Youth Development Organisation (LITRIYODO) is a community-focused organisation established in 2020 in Zomba District, Malawi.</p>
+      <p data-en="We believe education is a foundation for lasting transformation. Through our integrated thematic areas, we seek to expand opportunities, strengthen livelihoods and support healthier, informed and empowered communities." data-ny="Timakhulupirira kuti maphunziro ndi maziko a kusintha kosatha. Kudzera m'magawo athu osiyanasiyana, tikufuna kuwonjezera mwayi, kulimbikitsa moyo wa anthu komanso kuthandiza madera athanzi ndi odziwa zambiri.">We believe education is a foundation for lasting transformation. Through our integrated thematic areas, we seek to expand opportunities, strengthen livelihoods and support healthier, informed and empowered communities.</p>
+      <a href="about.html" class="btn btn-dark" data-en="Discover More About Us" data-ny="Dziwani Zambiri za Ife">Discover More About Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="section focus-section" id="what-we-do">
+  <div class="container">
+    <div class="focus-intro reveal">
+      <div class="section-heading">
+        <span class="eyebrow" data-en="Our Thematic Areas" data-ny="Magawo Athu a Ntchito">Our Thematic Areas</span>
+        <h2 data-en="What We Do" data-ny="Zomwe Timachita">What We Do</h2>
+        <p data-en="Our work is organised around four interconnected pillars that contribute to sustainable community transformation." data-ny="Ntchito zathu zimakhazikika pa magawo anayi ogwirizana omwe amathandiza kusintha madera mokhazikika.">Our work is organised around four interconnected pillars that contribute to sustainable community transformation.</p>
+      </div>
+      <a href="programmes.html" class="btn btn-dark" data-en="View All Programmes" data-ny="Onani Mapulogalamu Onse">View All Programmes</a>
+    </div>
+
+    <div class="focus-list">
+
+      <article class="focus-item reveal">
+        <div class="focus-number">01</div>
+        <div class="focus-main">
+          <h3 data-en="Education" data-ny="Maphunziro">Education</h3>
+          <p class="focus-summary" data-en="Building knowledge, skills and opportunities through inclusive education, digital literacy, reading promotion and youth mentorship." data-ny="Kumanga chidziwitso, maluso ndi mwayi kudzera mu maphunziro ophatikiza onse, luso la makompyuta, kulimbikitsa kuwerenga ndi upangiri kwa achinyamata.">Building knowledge, skills and opportunities through inclusive education, digital literacy, reading promotion and youth mentorship.</p>
+          <div class="focus-details">
+            <p data-en="Education is the foundation of our development approach. We seek to strengthen learning environments and equip learners, teachers and young people with practical knowledge and skills." data-ny="Maphunziro ndi maziko a njira yathu ya chitukuko. Tikufuna kulimbikitsa malo ophunzirira ndi kupatsa aphunzitsi, ophunzira ndi achinyamata chidziwitso ndi maluso othandiza.">Education is the foundation of our development approach. We seek to strengthen learning environments and equip learners, teachers and young people with practical knowledge and skills.</p>
+            <ul>
+              <li>Teacher digital literacy training</li>
+              <li>School library development</li>
+              <li>Literacy and reading promotion</li>
+              <li>Youth mentorship and skills training</li>
+            </ul>
+          </div>
+        </div>
+        <button class="expand-btn" aria-label="Expand Education" aria-expanded="false">+</button>
+      </article>
+
+      <article class="focus-item reveal">
+        <div class="focus-number">02</div>
+        <div class="focus-main">
+          <h3 data-en="Agriculture & Environment" data-ny="Ulimi ndi Chilengedwe">Agriculture & Environment</h3>
+          <p class="focus-summary" data-en="Promoting sustainable livelihoods, environmental responsibility and youth participation in agriculture and agribusiness." data-ny="Kulimbikitsa njira zokhazikika zopezera ndalama, kusamalira chilengedwe komanso kutenga nawo mbali kwa achinyamata mu ulimi ndi malonda a ulimi.">Promoting sustainable livelihoods, environmental responsibility and youth participation in agriculture and agribusiness.</p>
+          <div class="focus-details">
+            <p data-en="We promote practical approaches that connect environmental stewardship with economic opportunities and community resilience." data-ny="Timalimbikitsa njira zothandiza zomwe zimagwirizanitsa kusamalira chilengedwe ndi mwayi wachuma komanso kulimba kwa madera.">We promote practical approaches that connect environmental stewardship with economic opportunities and community resilience.</p>
+            <ul>
+              <li>Youth beekeeping enterprise training</li>
+              <li>Sustainable farming practices</li>
+              <li>Climate and environmental awareness</li>
+              <li>School-based income-generating projects</li>
+              <li>Agribusiness training</li>
+            </ul>
+          </div>
+        </div>
+        <button class="expand-btn" aria-label="Expand Agriculture and Environment" aria-expanded="false">+</button>
+      </article>
+
+      <article class="focus-item reveal">
+        <div class="focus-number">03</div>
+        <div class="focus-main">
+          <h3 data-en="Health" data-ny="Zaumoyo">Health</h3>
+          <p class="focus-summary" data-en="Strengthening community awareness and promoting healthier, safer and more informed communities." data-ny="Kulimbikitsa chidziwitso cha zaumoyo ndi kuthandiza madera kukhala athanzi, otetezeka komanso odziwa zambiri.">Strengthening community awareness and promoting healthier, safer and more informed communities.</p>
+          <div class="focus-details">
+            <p data-en="Our health initiatives focus on awareness, prevention and community wellbeing, recognising the importance of informed choices and supportive environments." data-ny="Ntchito zathu za zaumoyo zimayang'ana pa chidziwitso, kupewa matenda ndi moyo wabwino wa anthu, pozindikira kufunika kwa zisankho zodziwa bwino.">Our health initiatives focus on awareness, prevention and community wellbeing, recognising the importance of informed choices and supportive environments.</p>
+            <ul>
+              <li>Community health awareness</li>
+              <li>HIV/AIDS and disease prevention</li>
+              <li>Mental health and psychosocial support</li>
+              <li>Sanitation and hygiene promotion</li>
+            </ul>
+          </div>
+        </div>
+        <button class="expand-btn" aria-label="Expand Health" aria-expanded="false">+</button>
+      </article>
+
+      <article class="focus-item reveal">
+        <div class="focus-number">04</div>
+        <div class="focus-main">
+          <h3 data-en="Primary Justice" data-ny="Chilungamo Choyambirira">Primary Justice</h3>
+          <p class="focus-summary" data-en="Promoting legal awareness, human rights, child protection and access to basic justice information." data-ny="Kulimbikitsa chidziwitso cha malamulo, ufulu wa anthu, chitetezo cha ana ndi kupeza chidziwitso choyambirira cha chilungamo.">Promoting legal awareness, human rights, child protection and access to basic justice information.</p>
+          <div class="focus-details">
+            <p data-en="We seek to strengthen community understanding of rights and responsibilities and encourage safer, more informed communities." data-ny="Tikufuna kulimbikitsa kumvetsetsa kwa anthu pa ufulu ndi udindo wawo komanso kuthandiza kuti madera akhale otetezeka ndi odziwa zambiri.">We seek to strengthen community understanding of rights and responsibilities and encourage safer, more informed communities.</p>
+            <ul>
+              <li>Legal literacy and awareness</li>
+              <li>Child protection awareness</li>
+              <li>Gender-based violence prevention</li>
+              <li>Community rights and human rights education</li>
+            </ul>
+          </div>
+        </div>
+        <button class="expand-btn" aria-label="Expand Primary Justice" aria-expanded="false">+</button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STATISTICS -->
+<section class="impact-section" id="impact">
+  <div class="container impact-content">
+    <div class="impact-heading reveal">
+      <span class="eyebrow" data-en="Our Reach & Impact" data-ny="Kufikira Kwathu ndi Zotsatira">Our Reach & Impact</span>
+      <h2 data-en="Creating Change. Transforming Communities." data-ny="Kubweretsa Kusintha ndi Kutukula Madera">Creating Change. Transforming Communities.</h2>
+      <p data-en="Our growing commitment to building stronger, more empowered communities." data-ny="Kudzipereka kwathu pakumanga madera olimba komanso odzipatsa mphamvu.">Our growing commitment to building stronger, more empowered communities.</p>
+    </div>
+
+    <div class="impact-grid reveal">
+      <div class="impact-stat">
+        <span class="impact-number" data-count="4">0</span>
+        <span class="impact-label" data-en="Projects" data-ny="Ntchito">Projects</span>
+      </div>
+      <div class="impact-stat">
+        <span class="impact-number" data-count="67">0</span>
+        <span class="impact-label" data-en="Beneficiaries" data-ny="Opindula">Beneficiaries</span>
+      </div>
+      <div class="impact-stat">
+        <span class="impact-number" data-count="7">0</span>
+        <span class="impact-label" data-en="Schools" data-ny="Masukulu">Schools</span>
+      </div>
+      <div class="impact-stat">
+        <span class="impact-number" data-count="14">0</span>
+        <span class="impact-label" data-en="Group Village Heads (GVHs)" data-ny="Mafumu a Magulu a Midzi (GVH)">Group Village Heads (GVHs)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMMES -->
+<section class="section section-light" id="programmes">
+  <div class="container">
+    <div class="section-heading center reveal">
+      <span class="eyebrow">Our Programmes</span>
+      <h2 data-en="Building Opportunities Across Communities" data-ny="Kupanga Mwayi M'madera">Building Opportunities Across Communities</h2>
+      <p data-en="Our programmes connect education with practical solutions that respond to community needs." data-ny="Mapulogalamu athu amagwirizanitsa maphunziro ndi njira zothandiza zomwe zimayankha zosowa za madera.">Our programmes connect education with practical solutions that respond to community needs.</p>
+    </div>
+
+    <div class="programme-grid">
+      <article class="programme-card reveal">
+        <img src="images/education.jpg" alt="Education programme">
+        <div class="programme-card-content">
+          <h3>Education</h3>
+          <p>Knowledge, literacy and skills development.</p>
+        </div>
+      </article>
+      <article class="programme-card reveal">
+        <img src="images/agriculture.jpg" alt="Agriculture programme">
+        <div class="programme-card-content">
+          <h3>Agriculture & Environment</h3>
+          <p>Sustainable livelihoods and environmental stewardship.</p>
+        </div>
+      </article>
+      <article class="programme-card reveal">
+        <img src="images/health.jpg" alt="Health programme">
+        <div class="programme-card-content">
+          <h3>Health</h3>
+          <p>Awareness, prevention and community wellbeing.</p>
+        </div>
+      </article>
+      <article class="programme-card reveal">
+        <img src="images/justice.jpg" alt="Primary justice programme">
+        <div class="programme-card-content">
+          <h3>Primary Justice</h3>
+          <p>Rights awareness and access to justice information.</p>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:35px">
+      <a href="programmes.html" class="btn btn-dark">Explore Our Programmes</a>
+    </div>
+  </div>
+</section>
+
+<!-- VISION AND MISSION -->
+<section class="section" id="vision-mission">
+  <div class="container">
+    <div class="section-heading center reveal">
+      <span class="eyebrow" data-en="Our Direction" data-ny="Cholinga Chathu">Our Direction</span>
+      <h2 data-en="Our Vision & Mission" data-ny="Masomphenya ndi Cholinga Chathu">Our Vision & Mission</h2>
+    </div>
+
+    <div class="vm-grid">
+      <div class="vm-card reveal">
+        <h3 data-en="Our Vision" data-ny="Masomphenya Athu">Our Vision</h3>
+        <p data-en="A Malawi where communities are empowered through quality education, sustainable livelihoods, improved health, environmental responsibility, and access to primary justice." data-ny="Malawi momwe anthu a m'madera ali ndi mphamvu kudzera mu maphunziro abwino, njira zokhazikika zopezera ndalama, thanzi labwino, kusamalira chilengedwe ndi mwayi wopeza chilungamo choyambirira.">A Malawi where communities are empowered through quality education, sustainable livelihoods, improved health, environmental responsibility, and access to primary justice.</p>
+      </div>
+      <div class="vm-card reveal">
+        <h3 data-en="Our Mission" data-ny="Cholinga Chathu">Our Mission</h3>
+        <p data-en="To drive community transformation through education-centred development programmes that integrate agriculture and environmental sustainability, health awareness, and primary justice empowerment." data-ny="Kusintha madera kudzera mu mapulogalamu a chitukuko okhazikika pa maphunziro, omwe amaphatikiza ulimi ndi kusamalira chilengedwe, chidziwitso cha zaumoyo ndi kulimbikitsa chilungamo choyambirira.">To drive community transformation through education-centred development programmes that integrate agriculture and environmental sustainability, health awareness, and primary justice empowerment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGIC PRIORITIES -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-heading center reveal">
+      <span class="eyebrow">2026 – 2028</span>
+      <h2>Our Strategic Priorities</h2>
+      <p>Our current strategic direction focuses on practical, education-centred community development.</p>
+    </div>
+
+    <div class="priority-grid">
+      <article class="priority-card reveal">
+        <span>01</span>
+        <h3>Teacher Digital Literacy</h3>
+        <p>Improving digital literacy among primary school teachers in Zomba District.</p>
+      </article>
+      <article class="priority-card reveal">
+        <span>02</span>
+        <h3>Model School Libraries</h3>
+        <p>Establishing model school libraries to enhance reading culture.</p>
+      </article>
+      <article class="priority-card reveal">
+        <span>03</span>
+        <h3>Youth Beekeeping</h3>
+        <p>Training young people in sustainable beekeeping enterprises.</p>
+      </article>
+      <article class="priority-card reveal">
+        <span>04</span>
+        <h3>Environmental Conservation</h3>
+        <p>Promoting environmental conservation through education-linked initiatives.</p>
+      </article>
+      <article class="priority-card reveal">
+        <span>05</span>
+        <h3>Health Awareness</h3>
+        <p>Strengthening community awareness of health and wellbeing.</p>
+      </article>
+      <article class="priority-card reveal">
+        <span>06</span>
+        <h3>Legal Rights Awareness</h3>
+        <p>Supporting communities to understand rights and access primary justice information.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS AND STORIES -->
+<section class="section" id="stories">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">Projects & Impact</span>
+      <h2>Our Work in Communities</h2>
+      <p>Discover our activities, community experiences, updates and development initiatives.</p>
+    </div>
+
+    <div class="story-grid">
+      <article class="story-card reveal">
+        <img src="images/story-1.jpg" alt="Community education">
+        <div class="story-content">
+          <h3>Education & Learning Opportunities</h3>
+          <p>Explore initiatives that support knowledge, literacy and skills development.</p>
+        </div>
+      </article>
+      <article class="story-card reveal">
+        <img src="images/story-2.jpg" alt="Community development">
+        <div class="story-content">
+          <h3>Community Development</h3>
+          <p>Discover our commitment to community participation and sustainable development.</p>
+        </div>
+      </article>
+      <article class="story-card reveal">
+        <img src="images/story-3.jpg" alt="Youth opportunities">
+        <div class="story-content">
+          <h3>Youth Opportunities</h3>
+          <p>Learn about our focus on youth empowerment and practical opportunities.</p>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:35px">
+      <a href="projects.html" class="btn btn-dark">Explore Projects & Impact</a>
+    </div>
+  </div>
+</section>
+
+<!-- WORK WITH US -->
+<section class="section section-light" id="work-with-us">
+  <div class="container">
+    <div class="section-heading center reveal">
+      <span class="eyebrow">Get Involved</span>
+      <h2>Work With Us</h2>
+      <p>Join us in advancing community transformation through collaboration, participation and support.</p>
+    </div>
+
+    <div class="work-grid">
+      <article class="work-card reveal">
+        <h3>Volunteer With Us</h3>
+        <p>Share your time, knowledge and skills to support meaningful community initiatives.</p>
+        <a href="volunteer.html">Explore Volunteering →</a>
+      </article>
+      <article class="work-card reveal">
+        <h3>Partnerships & Support</h3>
+        <p>Collaborate with LITRIYODO to strengthen programmes and expand opportunities.</p>
+        <a href="partnerships.html">Explore Partnerships →</a>
+      </article>
+      <article class="work-card reveal">
+        <h3>Become a Member</h3>
+        <p>Be part of an organisation committed to education-centred community transformation.</p>
+        <a href="membership.html">Explore Membership →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GOVERNANCE -->
+<section class="section" id="governance">
+  <div class="container governance-grid">
+    <div class="governance-image reveal">
+      <img src="images/impact.jpg" alt="Organisational governance and community participation">
+    </div>
+    <div class="governance-content reveal">
+      <span class="eyebrow">Transparency & Accountability</span>
+      <h2>Responsible Governance</h2>
+      <p>LITRIYODO recognises the importance of integrity, transparency, accountability and community participation in achieving its mission.</p>
+      <p>Our governance framework provides for oversight, responsible leadership, financial accountability and organisational sustainability.</p>
+      <a href="resources.html" class="btn btn-dark">Governance & Resources</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-light" id="contact">
+  <div class="container">
+    <div class="section-heading center reveal">
+      <span class="eyebrow">Connect With Us</span>
+      <h2>Let's Create Opportunities Together</h2>
+      <p>Reach out to learn more about our work, explore collaboration or get involved.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Contact LITRIYODO</h3>
+        <p><strong>Location</strong><br>Zomba District, Malawi</p>
+        <p><strong>Organisation</strong><br>Lisan jala Transformative and Innovative Youth Development Organisation</p>
+        <p><strong>Our focus</strong><br>Education-centred community transformation.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label for="contactName">Full Name</label>
+          <input id="contactName" type="text" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input id="contactEmail" type="email" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label for="contactSubject">Subject</label>
+          <input id="contactSubject" type="text" placeholder="How can we help?" required>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" placeholder="Write your message..." required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <p id="formNotice" style="font-size:13px;color:var(--muted);margin-top:10px"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="LITRIYODO Logo">
+        <p>Rooted in Education, Rising Through Opportunities.</p>
+        <p style="margin-top:12px">Advancing education-centred community transformation in Malawi.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="about.html">About Us</a>
+        <a href="programmes.html">Our Programmes</a>
+        <a href="projects.html">Projects & Impact</a>
+        <a href="leadership.html">Our Leadership</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Get Involved</h3>
+        <a href="membership.html">Membership</a>
+        <a href="volunteer.html">Volunteer With Us</a>
+        <a href="partnerships.html">Partnerships & Support</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Resources</h3>
+        <a href="resources.html#constitution">Constitution</a>
+        <a href="resources.html#policies">Policies & Guidelines</a>
+        <a href="resources.html#reports">Reports</a>
+        <a href="news.html">News & Publications</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> LITRIYODO. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+/* MOBILE NAVIGATION */
+const menuToggle=document.getElementById("menuToggle");
+const navWrap=document.getElementById("navWrap");
+
+menuToggle.addEventListener("click",()=>{
+  const isOpen=navWrap.classList.toggle("show");
+  menuToggle.textContent=isOpen?"✕":"☰";
+  menuToggle.setAttribute("aria-expanded",String(isOpen));
+});
+
+/* DROPDOWN NAVIGATION */
+document.querySelectorAll(".nav-item").forEach(item=>{
+  const toggle=item.querySelector(".dropdown-toggle");
+  if(toggle){
+    toggle.addEventListener("click",e=>{
+      e.preventDefault();
+      const isOpen=item.classList.toggle("open");
+      toggle.setAttribute("aria-expanded",String(isOpen));
+    });
+  }
+
+  const link=item.querySelector(":scope > .nav-link:not(.dropdown-toggle)");
+  if(link && item.querySelector(".dropdown")){
+    link.addEventListener("click",e=>{
+      if(window.innerWidth<=800){
+        e.preventDefault();
+        item.classList.toggle("open");
+      }
+    });
+  }
+});
+
+/* CLOSE MOBILE MENU AFTER NAVIGATION */
+document.querySelectorAll(".dropdown a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    if(window.innerWidth<=800){
+      navWrap.classList.remove("show");
+      menuToggle.textContent="☰";
+      menuToggle.setAttribute("aria-expanded","false");
+    }
+  });
+});
+
+/* HERO SLIDESHOW */
+const slides=[...document.querySelectorAll(".hero-slide")];
+const controls=document.getElementById("heroControls");
+let currentSlide=0;
+let slideTimer;
+
+slides.forEach((slide,index)=>{
+  const dot=document.createElement("button");
+  dot.className="hero-dot"+(index===0?" active":"");
+  dot.setAttribute("aria-label","Show slide "+(index+1));
+  dot.addEventListener("click",()=>showSlide(index,true));
+  controls.appendChild(dot);
+});
+
+const dots=[...document.querySelectorAll(".hero-dot")];
+
+function showSlide(index,resetTimer=false){
+  slides[currentSlide].classList.remove("active");
+  dots[currentSlide].classList.remove("active");
+  currentSlide=index;
+  slides[currentSlide].classList.add("active");
+  dots[currentSlide].classList.add("active");
+  if(resetTimer)startSlideshow();
+}
+
+function startSlideshow(){
+  clearInterval(slideTimer);
+  slideTimer=setInterval(()=>{
+    showSlide((currentSlide+1)%slides.length);
+  },5500);
+}
+startSlideshow();
+
+/* EXPANDABLE THEMATIC AREAS */
+document.querySelectorAll(".focus-item").forEach(item=>{
+  const button=item.querySelector(".expand-btn");
+  button.addEventListener("click",()=>{
+    const expanded=item.classList.toggle("expanded");
+    button.setAttribute("aria-expanded",String(expanded));
+    button.setAttribute("aria-label",expanded?"Collapse section":"Expand section");
+    button.textContent=expanded?"−":"+";
+  });
+});
+
+/* SCROLL REVEAL ANIMATIONS */
+const revealObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("visible");
+      revealObserver.unobserve(entry.target);
+    }
+  });
+},{threshold:.12});
+
+document.querySelectorAll(".reveal").forEach(element=>{
+  revealObserver.observe(element);
+});
+
+/* ANIMATED IMPACT COUNTERS */
+let countersStarted=false;
+const impactSection=document.querySelector(".impact-grid");
+
+function animateCounter(element){
+  const target=Number(element.dataset.count);
+  const duration=1600;
+  const start=performance.now();
+
+  function update(now){
+    const progress=Math.min((now-start)/duration,1);
+    const eased=1-Math.pow(1-progress,3);
+    element.textContent=Math.round(target*eased);
+    if(progress<1)requestAnimationFrame(update);
+  }
+  requestAnimationFrame(update);
+}
+
+const counterObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting && !countersStarted){
+      countersStarted=true;
+      document.querySelectorAll(".impact-number").forEach(animateCounter);
+      counterObserver.disconnect();
+    }
+  });
+},{threshold:.35});
+counterObserver.observe(impactSection);
+
+/* ENGLISH / CHICHEWA TRANSLATION */
+let currentLanguage="en";
+
+function toggleLanguage(){
+  currentLanguage=currentLanguage==="en"?"ny":"en";
+  document.documentElement.lang=currentLanguage==="en"?"en":"ny";
+
+  document.querySelectorAll("[data-en][data-ny]").forEach(element=>{
+    element.textContent=currentLanguage==="en"
+      ?element.dataset.en
+      :element.dataset.ny;
+  });
+
+  document.getElementById("languageBtn").textContent=
+    currentLanguage==="en"?"CHICHEWA":"ENGLISH";
+}
+
+/* BACK TO TOP */
+const backTop=document.getElementById("backTop");
+
+window.addEventListener("scroll",()=>{
+  backTop.classList.toggle("show",window.scrollY>450);
+});
+backTop.addEventListener("click",()=>{
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+
+/* FOOTER YEAR */
+document.getElementById("year").textContent=new Date().getFullYear();
+
+/* CONTACT FORM PREVIEW */
+document.getElementById("contactForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  document.getElementById("formNotice").textContent=
+    "Thank you for your message. The contact form needs to be connected to a messaging service before it can send messages.";
+});
+</script>
+</body>
+</html>

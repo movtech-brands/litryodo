@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Leadership | LITRIYODO</title>
+<meta name="description" content="Discover the leadership and governance structure of LITRIYODO.">
+
+<style>
+:root {
+    --navy:#102B46;
+    --dark:#091B30;
+    --teal:#12A6A0;
+    --teal-dark:#087F7A;
+    --light:#F2F7FA;
+    --text:#526477;
+    --border:#DFE8EF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Cambria,Georgia,serif;color:var(--navy);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:1000;background:white;box-shadow:0 3px 18px #102b4610}
+.top-header{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand-name{font-size:20px;font-weight:bold}
+.tagline{font-size:12px;color:var(--teal-dark);font-style:italic}
+.header-actions{display:flex;align-items:center;gap:10px}
+.language-toggle,.menu-toggle{padding:9px 13px;border:1px solid var(--border);background:white;border-radius:6px;cursor:pointer}
+.menu-toggle{display:none;background:var(--navy);color:white;font-size:22px}
+.navbar{background:var(--navy);color:white}
+.nav-list{display:flex;justify-content:center;list-style:none}
+.nav-list>li{position:relative}
+.nav-list>li>a,.nav-list>li>button{display:block;padding:13px 11px;color:white;background:none;border:0;font:14px Cambria;cursor:pointer}
+.nav-list>li:hover>a,.nav-list>li:hover>button,.nav-list a.active{background:var(--teal-dark)}
+.dropdown{display:none;position:absolute;top:100%;left:0;min-width:220px;background:white;box-shadow:0 12px 30px #102b4620}
+.dropdown a{display:block;padding:11px 16px;color:var(--navy);border-bottom:1px solid var(--border);font-size:14px}
+.dropdown a:hover{background:#EAF7F6;color:var(--teal-dark)}
+.nav-list li:hover .dropdown,.nav-list li:focus-within .dropdown{display:block}
+
+/* HERO */
+.hero{padding:75px 0;background:linear-gradient(90deg,#091b30ed,#091b3080),url("images/hero-1.jpg") center/cover;color:white}
+.hero small{color:#7FE0D5;text-transform:uppercase;letter-spacing:2px;font-weight:bold}
+.hero h1{font-size:clamp(36px,5vw,55px);line-height:1.15;margin:13px 0}
+.hero p{max-width:650px;color:#E0EAF0;font-size:17px}
+
+/* CONTENT */
+.section{padding:70px 0}
+.light{background:var(--light)}
+.heading{text-align:center;max-width:700px;margin:0 auto 38px}
+.heading small{color:var(--teal-dark);text-transform:uppercase;letter-spacing:2px;font-weight:bold}
+.heading h2{font-size:34px;line-height:1.2;margin:8px 0 12px}
+.heading p{color:var(--text)}
+
+/* ORGANISATIONAL HIERARCHY */
+.hierarchy{max-width:850px;margin:auto;text-align:center}
+.level{background:white;border:1px solid var(--border);border-radius:9px;padding:20px;margin:auto;max-width:580px;box-shadow:0 7px 22px #102b4609;position:relative}
+.level h3{font-size:21px;margin-bottom:4px}
+.level p{color:var(--text);font-size:14px}
+.level .number{display:inline-grid;place-items:center;width:28px;height:28px;background:#DDF5F1;color:var(--teal-dark);border-radius:50%;font-weight:bold;margin-bottom:8px}
+.level.top{background:var(--navy);color:white;border:0}
+.level.top p{color:#D7E4ED}
+.level.board{background:var(--teal-dark);color:white;border:0}
+.level.board p{color:#E0F5F2}
+.level.executive{border:2px solid var(--teal)}
+.connector{height:35px;width:2px;background:var(--teal);margin:auto}
+.branch{height:2px;background:var(--teal);width:65%;margin:auto}
+.branch-row{display:grid;grid-template-columns:1fr 1fr;gap:22px;position:relative;margin-top:0}
+.branch-row .level{width:100%;height:100%}
+.level-bottom{max-width:100%;margin-top:25px;background:#E5F5F3}
+.hierarchy-note{font-size:13px;color:var(--text);margin-top:25px}
+
+/* GOVERNANCE ROLES */
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.role-card{background:white;border:1px solid var(--border);padding:22px;border-radius:9px}
+.role-card h3{font-size:19px;margin-bottom:8px}
+.role-card p{color:var(--text);font-size:14px}
+
+/* VALUES */
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.value{background:white;padding:18px;text-align:center;border-radius:7px;border-bottom:3px solid var(--teal);font-weight:bold}
+
+/* CTA */
+.cta{background:var(--navy);color:white;text-align:center;padding:65px 0}
+.cta h2{font-size:32px;margin-bottom:10px}
+.cta p{color:#D7E4ED;max-width:650px;margin:0 auto 20px}
+.btn{display:inline-block;padding:12px 22px;background:var(--teal);color:white;border-radius:5px;font-weight:bold}
+.btn:hover{background:var(--teal-dark)}
+
+/* FOOTER */
+footer{background:var(--dark);color:white;padding:45px 0 18px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px;padding-bottom:30px}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+.footer-brand img{width:45px;height:45px;object-fit:contain}
+.footer-column h3{color:#76DAD1;margin-bottom:12px;font-size:18px}
+.footer-column p,.footer-column a{font-size:14px;color:#C6D3DF}
+.footer-column a{display:block;margin-bottom:8px}
+.footer-column a:hover{color:white}
+.footer-bottom{border-top:1px solid #ffffff20;padding-top:17px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#AABAC8;font-size:13px}
+
+/* ANIMATION */
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:850px){
+ .nav-list>li>a,.nav-list>li>button{font-size:12px;padding:12px 7px}
+ .roles{grid-template-columns:repeat(2,1fr)}
+ .values{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+ .menu-toggle{display:block}
+ .navbar{display:none}
+ .navbar.open{display:block}
+ .nav-list{display:block;padding:8px 0}
+ .nav-list>li>a,.nav-list>li>button{width:100%;text-align:left;padding:13px 20px;font-size:15px}
+ .dropdown{position:static;box-shadow:none;background:#0C2944}
+ .dropdown a{color:white;padding-left:38px;border-color:#ffffff20}
+ .nav-list li.open .dropdown{display:block}
+ .hero{padding:60px 0}
+ .section{padding:55px 0}
+ .branch-row{grid-template-columns:1fr}
+ .branch{display:none}
+ .branch-row .level{margin-top:15px}
+ .roles{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+ .brand-name{font-size:16px}
+ .tagline{font-size:10px}
+ .brand img{width:44px;height:44px}
+ .values{grid-template-columns:1fr 1fr}
+ .footer-bottom{display:block;text-align:center}
+ .footer-bottom p{margin-bottom:7px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container top-header">
+<a href="index.html" class="brand">
+<img src="images/logo.png" alt="LITRIYODO Logo">
+<div>
+<div class="brand-name">LITRIYODO</div>
+<div class="tagline">Rooted in Education, Rising Through Opportunities</div>
+</div>
+</a>
+
+<div class="header-actions">
+<button class="language-toggle" id="languageToggle">Chichewa</button>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+</div>
+</div>
+
+<nav class="navbar" id="navbar">
+<ul class="nav-list">
+<li><a href="index.html" data-en="Home" data-ny="Kunyumba">Home</a></li>
+<li><a href="about.html" data-en="About Us" data-ny="Zokhudza Ife">About Us</a></li>
+<li>
+<button class="dropdown-toggle" type="button">Our Programmes ▾</button>
+<div class="dropdown">
+<a href="education.html">Education</a>
+<a href="agriculture.html">Agriculture &amp; Environment</a>
+<a href="health.html">Health</a>
+<a href="justice.html">Primary Justice</a>
+</div>
+</li>
+<li><a href="projects.html">Projects &amp; Impact</a></li>
+<li><a href="leadership.html" class="active">Our Leadership</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li>
+<button class="dropdown-toggle" type="button">Get Involved ▾</button>
+<div class="dropdown">
+<a href="volunteer.html">Volunteer With Us</a>
+<a href="partnerships.html">Partnerships &amp; Support</a>
+</div>
+</li>
+<li><a href="news.html">News</a></li>
+<li><a href="resources.html">Resources</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<small>Governance &amp; Leadership</small>
+<h1>Our Leadership</h1>
+<p>
+LITRIYODO is guided by a governance structure that promotes
+accountability, strategic direction, responsible management
+and community-centred development.
+</p>
+</div>
+</section>
+
+
+<!-- HIERARCHY -->
+<section class="section">
+<div class="container">
+
+<div class="heading reveal">
+<small>Organisational Structure</small>
+<h2>Our Leadership Hierarchy</h2>
+<p>
+The structure below illustrates the relationship between
+governance, executive management and programme implementation.
+</p>
+</div>
+
+<div class="hierarchy">
+
+<div class="level top reveal">
+<div class="number">1</div>
+<h3>General Assembly</h3>
+<p>Supreme decision-making body of the organisation</p>
+</div>
+
+<div class="connector"></div>
+
+<div class="level board reveal">
+<div class="number">2</div>
+<h3>Board of Directors</h3>
+<p>Governance, policy oversight and strategic direction</p>
+</div>
+
+<div class="connector"></div>
+
+<div class="level executive reveal">
+<div class="number">3</div>
+<h3>Founder &amp; Executive Director</h3>
+<p>Chief executive responsible for daily organisational leadership and implementation</p>
+</div>
+
+<div class="connector"></div>
+<div class="branch"></div>
+
+<div class="branch-row">
+
+<div class="level reveal">
+<div class="number">4</div>
+<h3>Operational Management Team</h3>
+<p>Coordinates administration, programmes, finance, reporting and organisational operations.</p>
+</div>
+
+<div class="level reveal">
+<div class="number">5</div>
+<h3>Programme Teams &amp; Volunteers</h3>
+<p>Support programme delivery, community engagement and field activities.</p>
+</div>
+
+</div>
+
+<p class="hierarchy-note">
+The Patron is a separate honorary and advisory role provided for
+in the organisation's governance framework. The position does
+not replace the Board's governance responsibilities.
+</p>
+
+</div>
+</div>
+</section>
+
+
+<!-- LEADERSHIP RESPONSIBILITIES -->
+<section class="section light">
+<div class="container">
+
+<div class="heading reveal">
+<small>Roles &amp; Responsibilities</small>
+<h2>How Leadership Works</h2>
+<p>
+Each level has a defined responsibility to support effective
+governance and programme implementation.
+</p>
+</div>
+
+<div class="roles">
+
+<div class="role-card reveal">
+<h3>General Assembly</h3>
+<p>
+Provides the highest level of member oversight, considers
+major organisational matters and exercises constitutional
+decision-making powers.
+</p>
+</div>
+
+<div class="role-card reveal">
+<h3>Board of Directors</h3>
+<p>
+Provides strategic oversight, approves plans and budgets,
+monitors accountability and guides organisational governance.
+</p>
+</div>
+
+<div class="role-card reveal">
+<h3>Founder &amp; Executive Director</h3>
+<p>
+Leads daily operations, coordinates staff, develops partnerships,
+mobilises resources and reports to the Board.
+</p>
+</div>
+
+<div class="role-card reveal">
+<h3>Operational Management Team</h3>
+<p>
+Coordinates the organisation's operational functions,
+administration, programme planning and reporting.
+</p>
+</div>
+
+<div class="role-card reveal">
+<h3>Programme Teams</h3>
+<p>
+Support the planning, coordination, implementation and
+monitoring of activities across the four thematic programmes.
+</p>
+</div>
+
+<div class="role-card reveal">
+<h3>Volunteers</h3>
+<p>
+Contribute skills, time and expertise to support community
+activities in line with organisational values and policies.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- VALUES -->
+<section class="section">
+<div class="container">
+
+<div class="heading reveal">
+<small>Our Foundation</small>
+<h2>Leadership Guided by Values</h2>
+<p>
+Our leadership and governance are guided by principles
+that promote trust, integrity and responsible service.
+</p>
+</div>
+
+<div class="values">
+<div class="value reveal">Integrity</div>
+<div class="value reveal">Accountability</div>
+<div class="value reveal">Transparency</div>
+<div class="value reveal">Inclusiveness</div>
+<div class="value reveal">Community Participation</div>
+<div class="value reveal">Sustainability</div>
+<div class="value reveal">Innovation</div>
+</div>
+
+</div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+<div class="container reveal">
+<h2>Building Stronger Communities Together.</h2>
+<p>
+We welcome individuals, professionals and partners who share
+our commitment to education-centred community transformation.
+</p>
+<a href="contact.html" class="btn">Connect With LITRIYODO</a>
+</div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-column">
+<div class="footer-brand">
+<img src="images/logo.png" alt="LITRIYODO Logo">
+<strong>LITRIYODO</strong>
+</div>
+<p>
+Lisan jala Transformative and Innovative Youth Development
+Organisation, committed to sustainable community transformation.
+</p>
+<p style="margin-top:12px;color:#76DAD1;font-style:italic">
+Rooted in Education, Rising Through Opportunities.
+</p>
+</div>
+
+<div class="footer-column">
+<h3>Quick Links</h3>
+<a href="index.html">Homepage</a>
+<a href="about.html">About Us</a>
+<a href="projects.html">Projects &amp; Impact</a>
+<a href="membership.html">Membership</a>
+<a href="contact.html">Contact Us</a>
+</div>
+
+<div class="footer-column">
+<h3>Our Programmes</h3>
+<a href="education.html">Education</a>
+<a href="agriculture.html">Agriculture &amp; Environment</a>
+<a href="health.html">Health</a>
+<a href="justice.html">Primary Justice</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© <span id="year"></span> LITRIYODO. All Rights Reserved.</p>
+<p>Zomba District, Malawi</p>
+</div>
+
+</div>
+</footer>
+
+
+<script>
+const menuToggle=document.getElementById("menuToggle");
+const navbar=document.getElementById("navbar");
+
+menuToggle.addEventListener("click",()=>{
+navbar.classList.toggle("open");
+menuToggle.textContent=navbar.classList.contains("open")?"×":"☰";
+});
+
+document.querySelectorAll(".dropdown-toggle").forEach(button=>{
+button.addEventListener("click",()=>{
+if(window.innerWidth<=700){
+button.parentElement.classList.toggle("open");
+}
+});
+});
+
+document.querySelectorAll(".nav-list a").forEach(link=>{
+link.addEventListener("click",()=>{
+navbar.classList.remove("open");
+menuToggle.textContent="☰";
+});
+});
+
+/* LANGUAGE TOGGLE */
+let language="en";
+document.getElementById("languageToggle").addEventListener("click",function(){
+
+language=language==="en"?"ny":"en";
+
+document.querySelectorAll("[data-en]").forEach(element=>{
+element.textContent=element.getAttribute(
+language==="en"?"data-en":"data-ny"
+);
+});
+
+this.textContent=language==="en"?"Chichewa":"English";
+document.documentElement.lang=language==="en"?"en":"ny";
+});
+
+/* SCROLL REVEAL */
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.12});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>

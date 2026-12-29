@@ -1,0 +1,2140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102B46">
+
+<title>Primary Justice Programme | LITRIYODO</title>
+<meta name="description" content="Discover LITRIYODO's Primary Justice Programme, promoting legal literacy, child protection, gender-based violence prevention and human rights awareness in Malawi.">
+
+<style>
+:root {
+    --navy: #102B46;
+    --dark: #091B30;
+    --teal: #12A6A0;
+    --teal-dark: #087F7A;
+    --light: #F2F7FA;
+    --white: #FFFFFF;
+    --text: #526477;
+    --border: #E2EAF0;
+    --shadow: 0 15px 40px rgba(16,43,70,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Cambria, Georgia, serif;
+    color: var(--navy);
+    background: white;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 3px 18px rgba(16,43,70,.07);
+}
+
+.top-header {
+    min-height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.brand img {
+    width: 57px;
+    height: 57px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.brand-tagline {
+    color: var(--teal-dark);
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 4px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.language-toggle {
+    padding: 9px 15px;
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--navy);
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.language-toggle:hover {
+    background: var(--teal);
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: var(--navy);
+    color: white;
+    border: 0;
+    width: 43px;
+    height: 43px;
+    border-radius: 8px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--navy);
+    color: white;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 3px;
+}
+
+.nav-list > li {
+    position: relative;
+}
+
+.nav-list > li > a,
+.nav-list > li > button {
+    display: block;
+    padding: 14px 12px;
+    color: white;
+    font-size: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .25s;
+}
+
+.nav-list > li:hover > a,
+.nav-list > li:hover > button,
+.nav-list > li > a.active {
+    background: var(--teal-dark);
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 235px;
+    background: white;
+    box-shadow: var(--shadow);
+    z-index: 20;
+}
+
+.dropdown a {
+    display: block;
+    padding: 12px 17px;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    transition: .25s;
+}
+
+.dropdown a:hover,
+.dropdown a.active {
+    background: #EAF7F6;
+    color: var(--teal-dark);
+    padding-left: 23px;
+}
+
+.nav-list li:hover .dropdown,
+.nav-list li:focus-within .dropdown {
+    display: block;
+}
+
+.dropdown-arrow {
+    font-size: 11px;
+    margin-left: 4px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 475px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(9,27,48,.95), rgba(9,27,48,.76), rgba(9,27,48,.34)),
+        url("images/justice.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 770px;
+    color: white;
+    padding: 90px 0;
+    animation: slideUp .9s ease both;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #8DE3D9;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 35px;
+    height: 2px;
+    background: var(--teal);
+}
+
+.hero h1 {
+    font-size: clamp(39px, 6vw, 66px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #62D4C9;
+}
+
+.hero p {
+    max-width: 670px;
+    font-size: 18px;
+    color: #E2EAF0;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background: var(--teal);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--teal-dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,.7);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-light {
+    background: var(--light);
+}
+
+.section-heading {
+    max-width: 740px;
+    margin-bottom: 42px;
+}
+
+.section-label {
+    color: var(--teal-dark);
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 16px;
+}
+
+/* INTRODUCTION */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.intro-image {
+    position: relative;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(9,27,48,.88);
+    color: white;
+    padding: 15px 18px;
+    border-left: 4px solid var(--teal);
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.intro-content h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    color: var(--text);
+    margin-bottom: 17px;
+}
+
+.check-list {
+    list-style: none;
+    margin-top: 22px;
+}
+
+.check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.check-list li span {
+    color: var(--teal-dark);
+    font-weight: bold;
+    font-size: 19px;
+}
+
+/* OBJECTIVES */
+
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.objective-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 27px 22px;
+    transition: .35s;
+}
+
+.objective-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: var(--teal);
+}
+
+.objective-number {
+    width: 43px;
+    height: 43px;
+    background: #DDF5F1;
+    color: var(--teal-dark);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 19px;
+}
+
+.objective-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.objective-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* FOCUS AREAS */
+
+.focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.focus-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 22px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.focus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.focus-card img {
+    width: 150px;
+    height: 100%;
+    min-height: 205px;
+    object-fit: cover;
+}
+
+.focus-content {
+    padding: 21px 18px 21px 0;
+}
+
+.focus-content h3 {
+    font-size: 20px;
+    line-height: 1.25;
+    margin-bottom: 9px;
+}
+
+.focus-content p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.focus-number {
+    color: var(--teal-dark);
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+    display: block;
+}
+
+/* FEATURE */
+
+.feature-section {
+    background: var(--navy);
+    color: white;
+    overflow: hidden;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.feature-content .section-label {
+    color: #70D8CE;
+}
+
+.feature-content h2 {
+    font-size: clamp(29px, 4vw, 40px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.feature-content p {
+    color: #D5E1EA;
+    margin-bottom: 17px;
+}
+
+.feature-list {
+    list-style: none;
+    margin-top: 22px;
+}
+
+.feature-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,.14);
+    color: #E7F1F5;
+}
+
+.feature-list li::before {
+    content: "✓";
+    color: #70D8CE;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* BENEFICIARIES */
+
+.beneficiary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.beneficiary-card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 9px;
+    border-top: 3px solid var(--teal);
+    box-shadow: 0 8px 25px rgba(16,43,70,.05);
+}
+
+.beneficiary-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.beneficiary-card p {
+    font-size: 14px;
+    color: var(--text);
+}
+
+/* IMPLEMENTATION */
+
+.implementation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.implementation-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.implementation-card .step {
+    color: var(--teal-dark);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.implementation-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.implementation-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* RIGHTS FEATURE */
+
+.rights-panel {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 40px;
+    align-items: center;
+    background: #E5F5F3;
+    border-radius: 12px;
+    padding: 42px;
+}
+
+.rights-panel h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.rights-panel p {
+    color: var(--text);
+    margin-bottom: 14px;
+}
+
+.rights-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.rights-points div {
+    background: white;
+    padding: 16px;
+    border-radius: 7px;
+    border-left: 3px solid var(--teal);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* SAFEGUARDING */
+
+.safeguarding-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.safeguarding-card {
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.safeguarding-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.safeguarding-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* PARTNERSHIPS */
+
+.partnership-box {
+    background: #E5F5F3;
+    padding: 42px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.partnership-box h2 {
+    font-size: 31px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.partnership-box p {
+    color: var(--text);
+}
+
+.partner-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.partner-types div {
+    background: white;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    border-left: 3px solid var(--teal);
+}
+
+/* OTHER PROGRAMMES */
+
+.programme-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.programme-link {
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.programme-link:hover {
+    border-color: var(--teal);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.programme-link h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+}
+
+.programme-link p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.programme-link a {
+    color: var(--teal-dark);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* CTA */
+
+.cta {
+    padding: 85px 0;
+    text-align: center;
+    background:
+        linear-gradient(rgba(9,27,48,.92), rgba(9,27,48,.92)),
+        url("images/justice.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.cta h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #D9E4EC;
+    max-width: 680px;
+    margin: 0 auto 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.footer-brand img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.footer-brand strong {
+    font-size: 19px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 17px;
+    color: #76DAD1;
+}
+
+.footer-column p,
+.footer-column a {
+    color: #C6D3DF;
+    font-size: 14px;
+}
+
+.footer-column a {
+    display: block;
+    margin-bottom: 10px;
+    transition: .2s;
+}
+
+.footer-column a:hover {
+    color: white;
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.14);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #AABAC8;
+    font-size: 13px;
+    flex-wrap: wrap;
+}
+
+/* BACK TO TOP */
+
+.back-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    background: var(--teal);
+    color: white;
+    border-radius: 50%;
+    font-size: 21px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    z-index: 900;
+}
+
+.back-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .75s ease, transform .75s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .nav-list > li > a,
+    .nav-list > li > button {
+        padding: 13px 8px;
+        font-size: 12px;
+    }
+
+    .objectives-grid,
+    .beneficiary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    .top-header {
+        min-height: 73px;
+    }
+
+    .brand img {
+        width: 47px;
+        height: 47px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .brand-tagline {
+        font-size: 10px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .navbar.open {
+        display: block;
+    }
+
+    .nav-list {
+        display: block;
+        padding: 8px 0 15px;
+    }
+
+    .nav-list > li {
+        width: 100%;
+    }
+
+    .nav-list > li > a,
+    .nav-list > li > button {
+        width: 100%;
+        text-align: left;
+        padding: 13px 20px;
+        font-size: 15px;
+    }
+
+    .dropdown {
+        position: static;
+        width: 100%;
+        min-width: 0;
+        box-shadow: none;
+        background: #0C2944;
+    }
+
+    .dropdown a {
+        color: white;
+        border-bottom-color: rgba(255,255,255,.1);
+        padding-left: 38px;
+    }
+
+    .dropdown a:hover,
+    .dropdown a.active {
+        color: white;
+        background: var(--teal-dark);
+        padding-left: 43px;
+    }
+
+    .nav-list li.open .dropdown {
+        display: block;
+    }
+
+    .hero {
+        min-height: 440px;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .intro-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .intro-image img,
+    .feature-image img {
+        height: 300px;
+    }
+
+    .focus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .implementation-grid,
+    .safeguarding-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rights-panel,
+    .partnership-box {
+        grid-template-columns: 1fr;
+        padding: 28px;
+    }
+
+    .programme-links {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-actions {
+        gap: 8px;
+    }
+
+    .language-toggle {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .brand-tagline {
+        font-size: 9px;
+    }
+
+    .objectives-grid,
+    .beneficiary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .focus-card {
+        grid-template-columns: 105px 1fr;
+        gap: 13px;
+    }
+
+    .focus-card img {
+        width: 105px;
+        min-height: 190px;
+    }
+
+    .focus-content {
+        padding: 17px 12px 17px 0;
+    }
+
+    .focus-content h3 {
+        font-size: 17px;
+    }
+
+    .rights-points,
+    .partner-types {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        display: block;
+        text-align: center;
+    }
+
+    .footer-bottom p {
+        margin-bottom: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container top-header">
+
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="LITRIYODO Logo">
+            <div>
+                <div class="brand-name">LITRIYODO</div>
+                <div class="brand-tagline">Rooted in Education, Rising Through Opportunities</div>
+            </div>
+        </a>
+
+        <div class="header-actions">
+            <button class="language-toggle" id="languageToggle" type="button">
+                Chichewa
+            </button>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+        </div>
+
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <ul class="nav-list">
+
+            <li>
+                <a href="index.html" data-en="Home" data-ny="Kunyumba">Home</a>
+            </li>
+
+            <li>
+                <a href="about.html" data-en="About Us" data-ny="Zokhudza Ife">About Us</a>
+            </li>
+
+            <li>
+                <button type="button" class="dropdown-toggle"
+                        data-en="Our Programmes" data-ny="Mapulogalamu Athu">
+                    Our Programmes <span class="dropdown-arrow">▼</span>
+                </button>
+
+                <div class="dropdown">
+                    <a href="education.html">Education</a>
+                    <a href="agriculture.html">Agriculture &amp; Environment</a>
+                    <a href="health.html">Health</a>
+                    <a href="justice.html" class="active">Primary Justice</a>
+                </div>
+            </li>
+
+            <li>
+                <a href="projects.html" data-en="Projects & Impact" data-ny="Ntchito ndi Zotsatira">Projects &amp; Impact</a>
+            </li>
+
+            <li>
+                <a href="leadership.html" data-en="Leadership" data-ny="Atsogoleri">Leadership</a>
+            </li>
+
+            <li>
+                <a href="membership.html" data-en="Membership" data-ny="Umembala">Membership</a>
+            </li>
+
+            <li>
+                <button type="button" class="dropdown-toggle"
+                        data-en="Get Involved" data-ny="Tengani Mbali">
+                    Get Involved <span class="dropdown-arrow">▼</span>
+                </button>
+
+                <div class="dropdown">
+                    <a href="volunteer.html">Volunteer With Us</a>
+                    <a href="partnerships.html">Partnerships &amp; Support</a>
+                </div>
+            </li>
+
+            <li>
+                <a href="news.html" data-en="News" data-ny="Nkhani">News</a>
+            </li>
+
+            <li>
+                <a href="resources.html" data-en="Resources" data-ny="Zikalata">Resources</a>
+            </li>
+
+            <li>
+                <a href="contact.html" data-en="Contact" data-ny="Lumikizanani">Contact</a>
+            </li>
+
+        </ul>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="eyebrow"
+                 data-en="Our Thematic Programme"
+                 data-ny="Gawo Lathu la Ntchito">
+                Our Thematic Programme
+            </div>
+
+            <h1 data-en="Primary Justice &amp; Empowered Communities"
+                data-ny="Chilungamo Choyambirira ndi Madera Olimbikitsidwa">
+                Primary Justice &amp; <span>Empowered Communities</span>
+            </h1>
+
+            <p data-en="Promoting legal literacy, child protection, human rights awareness and prevention of gender-based violence through community education and empowerment."
+               data-ny="Kulimbikitsa kudziwa malamulo, kuteteza ana, kudziwa ufulu wa anthu ndi kupewa nkhanza chifukwa cha jenda kudzera mu maphunziro a m'madera.">
+                Promoting legal literacy, child protection, human rights awareness and prevention of gender-based violence through community education and empowerment.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#focus-areas" class="btn btn-primary"
+                   data-en="Explore Our Focus Areas"
+                   data-ny="Onani Magawo Athu a Ntchito">
+                    Explore Our Focus Areas
+                </a>
+
+                <a href="contact.html" class="btn btn-outline"
+                   data-en="Work With Us"
+                   data-ny="Gwirizanani Nafe">
+                    Work With Us
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+    <div class="container intro-grid">
+
+        <div class="intro-image reveal">
+            <img src="images/justice.jpg"
+                 alt="Community participation and justice awareness">
+
+            <div class="image-caption">
+                Building informed communities where rights, dignity and justice matter.
+            </div>
+        </div>
+
+        <div class="intro-content reveal">
+
+            <div class="section-label">Our Primary Justice Programme</div>
+
+            <h2>Justice Begins with Awareness.</h2>
+
+            <p>
+                Access to justice is an important part of inclusive and
+                sustainable community development. Individuals and families
+                need to understand their rights, responsibilities and the
+                appropriate channels for seeking assistance when those
+                rights are violated.
+            </p>
+
+            <p>
+                LITRIYODO's Primary Justice Programme seeks to strengthen
+                community understanding of legal rights, promote child
+                protection, raise awareness about gender-based violence
+                and encourage respect for human dignity.
+            </p>
+
+            <p>
+                Through education, awareness and collaboration with relevant
+                institutions, the programme aims to empower people to make
+                informed decisions and seek appropriate support.
+            </p>
+
+            <ul class="check-list">
+                <li><span>✓</span> Legal literacy and community rights awareness</li>
+                <li><span>✓</span> Child protection awareness and advocacy</li>
+                <li><span>✓</span> Gender-based violence prevention and awareness</li>
+                <li><span>✓</span> Human rights education and empowerment</li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OBJECTIVES -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Programme Direction</div>
+            <h2>Our Primary Justice Objectives</h2>
+
+            <p>
+                We seek to build communities where people understand their
+                rights, respect the rights of others and know where to seek
+                appropriate assistance.
+            </p>
+        </div>
+
+        <div class="objectives-grid">
+
+            <div class="objective-card reveal">
+                <div class="objective-number">01</div>
+                <h3>Promote Legal Literacy</h3>
+                <p>
+                    Improve community understanding of basic legal rights,
+                    responsibilities and available justice pathways.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">02</div>
+                <h3>Strengthen Child Protection</h3>
+                <p>
+                    Promote awareness of children's rights, safety,
+                    protection and appropriate reporting channels.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">03</div>
+                <h3>Prevent Gender-Based Violence</h3>
+                <p>
+                    Raise awareness about GBV, harmful practices,
+                    equality, dignity and available support services.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">04</div>
+                <h3>Promote Human Rights</h3>
+                <p>
+                    Encourage respect for human dignity, equality,
+                    inclusion and the fundamental rights of all people.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOCUS AREAS -->
+
+<section class="section" id="focus-areas">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">What We Focus On</div>
+            <h2>Our Four Primary Justice Focus Areas</h2>
+
+            <p>
+                Our programme focuses on four interconnected areas
+                that contribute to informed, safe and rights-conscious
+                communities.
+            </p>
+        </div>
+
+        <div class="focus-grid">
+
+            <div class="focus-card reveal">
+                <img src="images/legal-awareness.jpg"
+                     alt="Community legal literacy education">
+
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 01</span>
+
+                    <h3>Legal Literacy &amp; Awareness</h3>
+
+                    <p>
+                        Promoting community knowledge of basic laws,
+                        legal rights, civic responsibilities and
+                        available channels for seeking justice.
+                    </p>
+                </div>
+            </div>
+
+            <div class="focus-card reveal">
+                <img src="images/child-protection.jpg"
+                     alt="Child protection and children's rights">
+
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 02</span>
+
+                    <h3>Child Protection &amp; Advocacy</h3>
+
+                    <p>
+                        Raising awareness of children's rights,
+                        child safety, prevention of abuse and
+                        appropriate child protection reporting systems.
+                    </p>
+                </div>
+            </div>
+
+            <div class="focus-card reveal">
+                <img src="images/gbv-awareness.jpg"
+                     alt="Gender equality and violence prevention awareness">
+
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 03</span>
+
+                    <h3>Gender-Based Violence Prevention</h3>
+
+                    <p>
+                        Promoting awareness of gender-based violence,
+                        equality, prevention, survivor dignity and
+                        access to appropriate support services.
+                    </p>
+                </div>
+            </div>
+
+            <div class="focus-card reveal">
+                <img src="images/human-rights.jpg"
+                     alt="Community human rights awareness">
+
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 04</span>
+
+                    <h3>Human Rights Education</h3>
+
+                    <p>
+                        Encouraging respect for human rights,
+                        equality, non-discrimination, participation
+                        and the dignity of every individual.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CHILD PROTECTION FEATURE -->
+
+<section class="section feature-section">
+    <div class="container feature-grid">
+
+        <div class="feature-image reveal">
+            <img src="images/child-protection.jpg"
+                 alt="Child protection and safe community environment">
+        </div>
+
+        <div class="feature-content reveal">
+
+            <div class="section-label">Protecting Children</div>
+
+            <h2>Every Child Deserves Safety, Dignity and Protection.</h2>
+
+            <p>
+                Children have the right to grow up in safe environments
+                where their dignity, development and wellbeing are respected.
+                Protecting children requires awareness, responsible action
+                and cooperation among families, communities and institutions.
+            </p>
+
+            <p>
+                LITRIYODO seeks to promote child protection awareness and
+                encourage communities to recognise risks, understand
+                children's rights and use appropriate protection and
+                reporting mechanisms.
+            </p>
+
+            <ul class="feature-list">
+                <li>Promoting awareness of children's rights and responsibilities.</li>
+                <li>Encouraging safe and protective family and community environments.</li>
+                <li>Raising awareness about child abuse, exploitation and neglect.</li>
+                <li>Promoting appropriate reporting and referral pathways.</li>
+                <li>Encouraging responsible participation of adults working with children.</li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- BENEFICIARIES -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Who We Seek to Reach</div>
+            <h2>Justice and Rights for Everyone</h2>
+
+            <p>
+                Our approach recognises that access to information,
+                protection and justice should be inclusive and
+                responsive to the needs of different community groups.
+            </p>
+        </div>
+
+        <div class="beneficiary-grid">
+
+            <div class="beneficiary-card reveal">
+                <h3>Children &amp; Young People</h3>
+                <p>
+                    Promoting knowledge of children's rights,
+                    personal safety, protection and responsible citizenship.
+                </p>
+            </div>
+
+            <div class="beneficiary-card reveal">
+                <h3>Women &amp; Girls</h3>
+                <p>
+                    Encouraging awareness of equality, dignity,
+                    protection and available support mechanisms.
+                </p>
+            </div>
+
+            <div class="beneficiary-card reveal">
+                <h3>Families &amp; Households</h3>
+                <p>
+                    Strengthening understanding of rights,
+                    responsibilities, child protection and peaceful
+                    community relationships.
+                </p>
+            </div>
+
+            <div class="beneficiary-card reveal">
+                <h3>Community Structures</h3>
+                <p>
+                    Engaging local leaders, community groups and
+                    relevant stakeholders in justice awareness.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- HUMAN RIGHTS FEATURE -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="rights-panel reveal">
+
+            <div>
+                <div class="section-label">Human Rights &amp; Dignity</div>
+
+                <h2>Building Communities That Respect Every Person.</h2>
+
+                <p>
+                    Human rights education helps individuals understand
+                    their dignity, freedoms and responsibilities.
+                    It also encourages people to respect the rights
+                    of others and challenge discrimination.
+                </p>
+
+                <p>
+                    LITRIYODO seeks to promote an inclusive culture
+                    in which everyone can participate in community
+                    development without discrimination or exclusion.
+                </p>
+            </div>
+
+            <div class="rights-points">
+                <div>Equality &amp; Non-discrimination</div>
+                <div>Human Dignity</div>
+                <div>Community Participation</div>
+                <div>Rights &amp; Responsibilities</div>
+                <div>Inclusion &amp; Respect</div>
+                <div>Access to Information</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- IMPLEMENTATION -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">How We Work</div>
+            <h2>Our Implementation Approach</h2>
+
+            <p>
+                We seek to promote justice awareness through education,
+                community engagement and collaboration with relevant
+                service providers and institutions.
+            </p>
+        </div>
+
+        <div class="implementation-grid">
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 01</div>
+                <h3>Community Engagement</h3>
+                <p>
+                    Engage community members, local leaders and
+                    relevant stakeholders to understand awareness
+                    needs and identify programme priorities.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 02</div>
+                <h3>Legal Awareness Education</h3>
+                <p>
+                    Facilitate accessible education on basic rights,
+                    responsibilities, child protection and
+                    available justice mechanisms.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 03</div>
+                <h3>Partnership &amp; Referral</h3>
+                <p>
+                    Collaborate with qualified legal professionals,
+                    protection actors and relevant institutions
+                    for specialised assistance and referrals.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 04</div>
+                <h3>Inclusive Participation</h3>
+                <p>
+                    Encourage the participation of women, young
+                    people, children through appropriate safeguarding
+                    measures and other community groups.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 05</div>
+                <h3>Monitoring &amp; Learning</h3>
+                <p>
+                    Document programme activities, collect feedback
+                    and use learning to improve future community
+                    awareness initiatives.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 06</div>
+                <h3>Responsible Practice</h3>
+                <p>
+                    Uphold confidentiality, safeguarding, impartiality
+                    and respect for the dignity and rights of all
+                    programme participants.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SAFEGUARDING -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Our Responsibility</div>
+            <h2>Protection, Confidentiality and Accountability</h2>
+
+            <p>
+                Justice-related activities may involve sensitive
+                information and vulnerable individuals. We therefore
+                seek to uphold responsible and ethical practices.
+            </p>
+        </div>
+
+        <div class="safeguarding-grid">
+
+            <div class="safeguarding-card reveal">
+                <h3>Confidentiality &amp; Privacy</h3>
+                <p>
+                    Respect the privacy of individuals and protect
+                    sensitive information shared during programme
+                    activities.
+                </p>
+            </div>
+
+            <div class="safeguarding-card reveal">
+                <h3>Child Safeguarding</h3>
+                <p>
+                    Promote safe participation, appropriate supervision
+                    and responsible conduct when engaging with children.
+                </p>
+            </div>
+
+            <div class="safeguarding-card reveal">
+                <h3>Survivor-Centred Respect</h3>
+                <p>
+                    Respect the dignity, choices, privacy and safety
+                    of people affected by violence or abuse.
+                </p>
+            </div>
+
+            <div class="safeguarding-card reveal">
+                <h3>Non-discrimination</h3>
+                <p>
+                    Promote equal treatment and participation without
+                    discrimination, stigma or exclusion.
+                </p>
+            </div>
+
+            <div class="safeguarding-card reveal">
+                <h3>Appropriate Referrals</h3>
+                <p>
+                    Encourage people needing specialised legal,
+                    protection or psychosocial assistance to access
+                    qualified service providers.
+                </p>
+            </div>
+
+            <div class="safeguarding-card reveal">
+                <h3>Accountability</h3>
+                <p>
+                    Encourage ethical conduct, transparency,
+                    responsible reporting and proper use of
+                    organisational resources.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- IMPORTANT ROLE CLARIFICATION -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Our Role</div>
+            <h2>Community Empowerment Through Awareness</h2>
+
+            <p>
+                LITRIYODO's Primary Justice Programme focuses on
+                community education, awareness, advocacy and
+                appropriate connections to existing services.
+            </p>
+        </div>
+
+        <div class="rights-panel reveal">
+
+            <div>
+                <h2>Connecting Communities to Appropriate Support.</h2>
+
+                <p>
+                    The programme is intended to help people understand
+                    where and how to seek assistance when they experience
+                    rights violations, abuse, discrimination or other
+                    justice-related concerns.
+                </p>
+
+                <p>
+                    LITRIYODO does not present itself as a court,
+                    law enforcement agency or legal practice.
+                    Individual legal representation, investigations,
+                    clinical services and formal protection interventions
+                    should be handled by appropriately authorised
+                    professionals and institutions.
+                </p>
+            </div>
+
+            <div class="rights-points">
+                <div>Legal Aid Services</div>
+                <div>Police &amp; Protection Services</div>
+                <div>Social Welfare Services</div>
+                <div>Child Protection Structures</div>
+                <div>Qualified Legal Professionals</div>
+                <div>Relevant Community Institutions</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PARTNERSHIPS -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="partnership-box reveal">
+
+            <div>
+                <div class="section-label">Working Together</div>
+
+                <h2>Partnerships for Access to Justice.</h2>
+
+                <p>
+                    Promoting access to justice requires cooperation
+                    between communities, institutions and professionals.
+                    LITRIYODO seeks to build relationships with relevant
+                    stakeholders who can contribute knowledge, expertise,
+                    resources and support.
+                </p>
+
+                <p style="margin-top:15px;">
+                    We welcome collaboration with organisations and
+                    professionals committed to human rights, child
+                    protection, gender equality and community empowerment.
+                </p>
+            </div>
+
+            <div class="partner-types">
+                <div>Legal Aid Institutions</div>
+                <div>Social Welfare Offices</div>
+                <div>Child Protection Actors</div>
+                <div>Community Leaders</div>
+                <div>Civil Society Organisations</div>
+                <div>Human Rights Organisations</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OTHER PROGRAMMES -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Our Integrated Approach</div>
+            <h2>Four Pillars. One Development Vision.</h2>
+
+            <p>
+                Primary Justice works alongside our other thematic
+                programmes to promote inclusive and sustainable
+                community transformation.
+            </p>
+        </div>
+
+        <div class="programme-links">
+
+            <div class="programme-link reveal">
+                <h3>Education</h3>
+                <p>
+                    Promoting literacy, digital skills, school libraries
+                    and youth development.
+                </p>
+                <a href="education.html">Explore Education →</a>
+            </div>
+
+            <div class="programme-link reveal">
+                <h3>Agriculture &amp; Environment</h3>
+                <p>
+                    Encouraging sustainable farming, beekeeping,
+                    agribusiness and environmental responsibility.
+                </p>
+                <a href="agriculture.html">Explore Agriculture →</a>
+            </div>
+
+            <div class="programme-link reveal">
+                <h3>Health</h3>
+                <p>
+                    Promoting community health awareness, disease
+                    prevention, mental wellbeing and hygiene.
+                </p>
+                <a href="health.html">Explore Health →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+    <div class="container reveal">
+
+        <div class="section-label">Be Part of the Change</div>
+
+        <h2>Promoting Rights, Dignity and Justice Together.</h2>
+
+        <p>
+            Your knowledge, professional expertise, partnership or
+            support can help build communities that understand their
+            rights and promote justice for all.
+        </p>
+
+        <div class="hero-buttons" style="justify-content:center;">
+
+            <a href="volunteer.html" class="btn btn-primary">
+                Volunteer With Us
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+                Contact LITRIYODO
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="LITRIYODO Logo">
+                    <strong>LITRIYODO</strong>
+                </div>
+
+                <p>
+                    Lisan jala Transformative and Innovative Youth
+                    Development Organisation is committed to community
+                    transformation through education-centred
+                    development initiatives.
+                </p>
+
+                <p style="margin-top:15px; color:#76DAD1; font-style:italic;">
+                    Rooted in Education, Rising Through Opportunities.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Homepage</a>
+                <a href="about.html">About Us</a>
+                <a href="projects.html">Projects &amp; Impact</a>
+                <a href="leadership.html">Our Leadership</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Our Programmes</h3>
+                <a href="education.html">Education</a>
+                <a href="agriculture.html">Agriculture &amp; Environment</a>
+                <a href="health.html">Health</a>
+                <a href="justice.html">Primary Justice</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Get Involved</h3>
+                <a href="volunteer.html">Volunteer With Us</a>
+                <a href="partnerships.html">Partnerships &amp; Support</a>
+                <a href="membership.html">Become a Member</a>
+                <a href="resources.html">Governance &amp; Resources</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> LITRIYODO. All Rights Reserved.</p>
+            <p>Zomba District, Malawi</p>
+        </div>
+
+    </div>
+</footer>
+
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+
+<script>
+
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navbar.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.innerHTML = isOpen ? "×" : "☰";
+});
+
+
+/* MOBILE DROPDOWNS */
+
+document.querySelectorAll(".dropdown-toggle").forEach(button => {
+
+    button.addEventListener("click", function () {
+
+        if (window.innerWidth <= 760) {
+
+            const parent = this.parentElement;
+            parent.classList.toggle("open");
+
+        }
+
+    });
+
+});
+
+
+/* CLOSE MOBILE MENU AFTER NAVIGATION */
+
+document.querySelectorAll(".nav-list a").forEach(link => {
+
+    link.addEventListener("click", function () {
+
+        if (window.innerWidth <= 760) {
+
+            navbar.classList.remove("open");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.innerHTML = "☰";
+
+        }
+
+    });
+
+});
+
+
+/* LANGUAGE SWITCHING */
+
+let currentLanguage = "en";
+
+const languageToggle = document.getElementById("languageToggle");
+
+function changeLanguage(language) {
+
+    document.querySelectorAll("[data-en]").forEach(element => {
+
+        const translation = element.getAttribute(
+            language === "en" ? "data-en" : "data-ny"
+        );
+
+        if (translation !== null) {
+            element.textContent = translation;
+        }
+
+    });
+
+    currentLanguage = language;
+
+    languageToggle.textContent =
+        language === "en" ? "Chichewa" : "English";
+
+    document.documentElement.lang =
+        language === "en" ? "en" : "ny";
+
+}
+
+languageToggle.addEventListener("click", function () {
+
+    changeLanguage(currentLanguage === "en" ? "ny" : "en");
+
+});
+
+
+/* SCROLL REVEAL */
+
+const revealObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            revealObserver.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    revealObserver.observe(element);
+});
+
+
+/* BACK TO TOP */
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 450) {
+
+        backTop.classList.add("show");
+
+    } else {
+
+        backTop.classList.remove("show");
+
+    }
+
+});
+
+backTop.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+
+/* FOOTER YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>

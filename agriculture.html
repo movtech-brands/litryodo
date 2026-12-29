@@ -1,0 +1,1592 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102B46">
+<meta name="description" content="Explore LITRIYODO's Agriculture and Environment Programme, promoting sustainable farming, youth beekeeping enterprises, agribusiness and environmental conservation in Malawi.">
+<title>Agriculture & Environment | LITRIYODO</title>
+
+<style>
+:root{
+  --navy:#102B46;
+  --navy-dark:#091B30;
+  --navy-light:#183B5C;
+  --teal:#12A6A0;
+  --teal-dark:#087F7A;
+  --teal-light:#E4F7F5;
+  --white:#fff;
+  --light:#F4F8FB;
+  --text:#263747;
+  --muted:#68798A;
+  --border:#E3EAF0;
+  --shadow:0 15px 40px rgba(9,27,48,.10);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  font-family:Cambria,Georgia,serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+
+.container{
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+.section{padding:85px 0}
+
+.section-label{
+  color:var(--teal-dark);
+  font-size:14px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:12px;
+}
+
+.section-title{
+  color:var(--navy);
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.2;
+  margin-bottom:18px;
+}
+
+.section-description{
+  color:var(--muted);
+  font-size:17px;
+  max-width:780px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  padding:13px 24px;
+  border-radius:5px;
+  background:var(--teal);
+  color:#fff;
+  font-weight:bold;
+  border:1px solid var(--teal);
+  transition:.3s;
+}
+
+.btn:hover{
+  background:var(--teal-dark);
+  border-color:var(--teal-dark);
+  transform:translateY(-3px);
+  box-shadow:0 9px 22px rgba(18,166,160,.22);
+}
+
+.btn-outline{
+  background:transparent;
+  border-color:rgba(255,255,255,.7);
+  color:#fff;
+}
+
+.btn-outline:hover{
+  background:#fff;
+  color:var(--navy);
+  border-color:#fff;
+}
+
+/* HEADER */
+
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#fff;
+  box-shadow:0 3px 20px rgba(0,0,0,.07);
+}
+
+.header-main{
+  min-height:85px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+
+.brand img{
+  width:62px;
+  height:62px;
+  object-fit:contain;
+}
+
+.brand-text h2{
+  font-size:21px;
+  color:var(--navy);
+  line-height:1.1;
+}
+
+.brand-text p{
+  font-size:12px;
+  color:var(--teal-dark);
+  font-style:italic;
+  margin-top:5px;
+}
+
+.header-actions{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.language-btn{
+  background:var(--teal-light);
+  color:var(--navy);
+  border:1px solid #C6EAE7;
+  padding:9px 13px;
+  border-radius:4px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:13px;
+}
+
+.menu-toggle{
+  width:43px;
+  height:43px;
+  border:0;
+  background:var(--navy);
+  color:#fff;
+  border-radius:4px;
+  font-size:24px;
+  cursor:pointer;
+  display:none;
+}
+
+.main-nav{background:var(--navy)}
+
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.nav-item{position:relative}
+
+.nav-link{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  color:#fff;
+  padding:15px 12px;
+  font-size:14px;
+  transition:.25s;
+}
+
+.nav-link:hover,.nav-link.active{
+  background:var(--teal-dark);
+}
+
+.dropdown{
+  position:absolute;
+  top:100%;
+  left:0;
+  min-width:245px;
+  background:#fff;
+  box-shadow:var(--shadow);
+  border-top:3px solid var(--teal);
+  display:none;
+  z-index:100;
+}
+
+.nav-item:hover .dropdown,
+.nav-item:focus-within .dropdown{
+  display:block;
+}
+
+.dropdown a{
+  display:block;
+  padding:12px 17px;
+  color:var(--navy);
+  border-bottom:1px solid var(--border);
+  font-size:14px;
+}
+
+.dropdown a:hover,
+.dropdown a.current{
+  background:var(--teal-light);
+  color:var(--teal-dark);
+}
+
+.dropdown-arrow{font-size:11px}
+
+/* HERO */
+
+.page-hero{
+  min-height:520px;
+  background:
+    linear-gradient(90deg,rgba(5,22,40,.92),rgba(9,35,57,.70),rgba(9,27,48,.32)),
+    url('images/agriculture.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  color:#fff;
+}
+
+.hero-content{
+  max-width:850px;
+  padding:95px 0;
+  animation:heroIn .9s ease both;
+}
+
+.breadcrumb{
+  font-size:14px;
+  color:#C4E9E6;
+  margin-bottom:22px;
+}
+
+.breadcrumb a:hover{text-decoration:underline}
+
+.hero-tag{
+  display:inline-block;
+  border-left:4px solid var(--teal);
+  padding:7px 14px;
+  background:rgba(255,255,255,.10);
+  color:#D9F5F2;
+  font-size:14px;
+  margin-bottom:22px;
+  letter-spacing:1px;
+}
+
+.hero-content h1{
+  font-size:clamp(43px,6vw,70px);
+  line-height:1.08;
+  margin-bottom:22px;
+}
+
+.hero-content h1 span{color:#51D0C7}
+
+.hero-content p{
+  font-size:19px;
+  line-height:1.8;
+  color:#E2EBF2;
+  max-width:730px;
+  margin-bottom:30px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+@keyframes heroIn{
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* INTRODUCTION */
+
+.intro-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:60px;
+  align-items:center;
+}
+
+.intro-copy p{
+  color:var(--muted);
+  font-size:17px;
+  margin-bottom:17px;
+}
+
+.intro-image{position:relative}
+
+.intro-image img{
+  width:100%;
+  height:430px;
+  object-fit:cover;
+  border-radius:5px;
+  box-shadow:var(--shadow);
+}
+
+.image-caption{
+  position:absolute;
+  bottom:-18px;
+  right:-15px;
+  max-width:245px;
+  background:var(--teal);
+  color:#fff;
+  padding:20px 24px;
+  box-shadow:var(--shadow);
+}
+
+.image-caption strong{
+  display:block;
+  font-size:22px;
+}
+
+.image-caption span{font-size:14px}
+
+.quote-box{
+  border-left:4px solid var(--teal);
+  background:var(--light);
+  padding:20px;
+  color:var(--navy);
+  font-size:18px;
+  font-style:italic;
+  margin:25px 0;
+}
+
+/* OBJECTIVES */
+
+.objectives-section{background:var(--light)}
+
+.objectives-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  margin-top:38px;
+}
+
+.objective{
+  display:flex;
+  gap:17px;
+  padding:25px;
+  background:#fff;
+  border:1px solid var(--border);
+  transition:.3s;
+}
+
+.objective:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+  border-color:#B7E4E0;
+}
+
+.objective-number{
+  color:var(--teal);
+  font-size:26px;
+  font-weight:bold;
+}
+
+.objective h3{
+  color:var(--navy);
+  font-size:21px;
+  margin-bottom:7px;
+}
+
+.objective p{
+  color:var(--muted);
+  font-size:15px;
+}
+
+/* FOCUS AREAS */
+
+.focus-section{background:#fff}
+
+.focus-list{
+  margin-top:40px;
+  border-top:1px solid var(--border);
+}
+
+.focus-item{
+  display:grid;
+  grid-template-columns:85px 1fr 45px;
+  gap:22px;
+  align-items:start;
+  padding:30px 12px;
+  border-bottom:1px solid var(--border);
+  transition:.3s;
+}
+
+.focus-item:hover{
+  background:var(--light);
+  padding-left:22px;
+  padding-right:22px;
+}
+
+.focus-number{
+  font-size:32px;
+  color:var(--teal);
+  font-weight:bold;
+}
+
+.focus-item h3{
+  font-size:25px;
+  color:var(--navy);
+  margin-bottom:9px;
+}
+
+.focus-item p{
+  color:var(--muted);
+  font-size:16px;
+  margin-bottom:13px;
+}
+
+.focus-item ul{
+  padding-left:20px;
+  color:#536879;
+  font-size:15px;
+}
+
+.focus-item li{margin-bottom:5px}
+
+.focus-icon{
+  width:43px;
+  height:43px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--teal-light);
+  color:var(--teal-dark);
+  font-size:22px;
+}
+
+/* BEEKEEPING FEATURE */
+
+.beekeeping-section{
+  background:var(--navy-dark);
+  color:#fff;
+}
+
+.beekeeping-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.beekeeping-image img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  border-radius:5px;
+}
+
+.beekeeping-section .section-title{color:#fff}
+.beekeeping-section .section-description{color:#CBD9E4}
+
+.beekeeping-copy p{
+  color:#D4E0E9;
+  font-size:16px;
+  margin-bottom:17px;
+}
+
+.beekeeping-points{
+  display:grid;
+  gap:12px;
+  margin:25px 0;
+}
+
+.beekeeping-point{
+  display:flex;
+  gap:12px;
+  color:#E5EEF4;
+}
+
+.beekeeping-point span{
+  color:#51D0C7;
+  font-weight:bold;
+}
+
+/* BENEFICIARIES */
+
+.beneficiaries-section{
+  background:var(--light);
+}
+
+.beneficiary-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
+  margin-top:40px;
+}
+
+.beneficiary{
+  padding:25px 20px;
+  background:#fff;
+  border:1px solid var(--border);
+  transition:.3s;
+}
+
+.beneficiary:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+}
+
+.beneficiary span{
+  display:block;
+  color:var(--teal);
+  font-size:27px;
+  margin-bottom:12px;
+}
+
+.beneficiary h3{
+  color:var(--navy);
+  font-size:20px;
+  margin-bottom:9px;
+}
+
+.beneficiary p{
+  color:var(--muted);
+  font-size:15px;
+}
+
+/* APPROACH */
+
+.approach-section{background:#fff}
+
+.approach-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:38px;
+}
+
+.approach-card{
+  padding:28px;
+  background:var(--light);
+  border-top:3px solid var(--teal);
+}
+
+.approach-card h3{
+  color:var(--navy);
+  font-size:22px;
+  margin-bottom:11px;
+}
+
+.approach-card p{
+  color:var(--muted);
+  font-size:15px;
+}
+
+/* OUTCOMES */
+
+.outcomes-section{background:var(--light)}
+
+.outcomes-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin-top:35px;
+}
+
+.outcome{
+  display:flex;
+  align-items:flex-start;
+  gap:13px;
+  padding:18px;
+  background:#fff;
+}
+
+.outcome span{
+  color:var(--teal-dark);
+  font-size:22px;
+  line-height:1;
+}
+
+.outcome p{
+  color:var(--navy);
+  font-size:16px;
+}
+
+/* PARTNERS */
+
+.partners-section{
+  background:var(--teal-light);
+  text-align:center;
+}
+
+.partners-section .section-description{
+  margin:0 auto;
+}
+
+.partner-types{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:30px;
+}
+
+.partner-types span{
+  padding:11px 19px;
+  border:1px solid #B9E1DD;
+  background:#fff;
+  border-radius:30px;
+  color:var(--navy);
+  font-size:15px;
+}
+
+/* OTHER PROGRAMMES */
+
+.other-programmes{background:#fff}
+
+.programme-links{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+  margin-top:35px;
+}
+
+.programme-link{
+  background:var(--light);
+  padding:24px;
+  border:1px solid var(--border);
+  transition:.3s;
+}
+
+.programme-link:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+}
+
+.programme-link h3{
+  color:var(--navy);
+  font-size:21px;
+  margin-bottom:7px;
+}
+
+.programme-link p{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:14px;
+}
+
+.programme-link a{
+  color:var(--teal-dark);
+  font-weight:bold;
+  font-size:14px;
+}
+
+/* CTA */
+
+.cta-section{
+  background:
+    linear-gradient(90deg,rgba(9,27,48,.94),rgba(16,43,70,.85)),
+    url('images/agriculture.jpg') center/cover;
+  text-align:center;
+  padding:80px 20px;
+  color:#fff;
+}
+
+.cta-section h2{
+  font-size:clamp(30px,4vw,43px);
+  margin-bottom:17px;
+}
+
+.cta-section p{
+  max-width:720px;
+  margin:0 auto 27px;
+  color:#D8E5EE;
+  font-size:17px;
+}
+
+/* FOOTER */
+
+.site-footer{
+  background:#071727;
+  color:#D4E0E9;
+  padding:60px 0 20px;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.3fr 1fr 1fr 1fr;
+  gap:35px;
+  padding-bottom:40px;
+}
+
+.footer-brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:17px;
+}
+
+.footer-brand img{
+  width:55px;
+  height:55px;
+  object-fit:contain;
+}
+
+.footer-brand strong{
+  font-size:21px;
+  color:#fff;
+}
+
+.footer-column h3{
+  color:#fff;
+  font-size:19px;
+  margin-bottom:16px;
+}
+
+.footer-column p,
+.footer-column a{
+  display:block;
+  color:#B7C6D2;
+  font-size:15px;
+  margin-bottom:10px;
+}
+
+.footer-column a:hover{color:#50D0C7}
+
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  padding-top:20px;
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+  color:#9EAFBD;
+  font-size:13px;
+}
+
+.back-top{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  width:45px;
+  height:45px;
+  background:var(--teal);
+  color:#fff;
+  border:0;
+  border-radius:50%;
+  font-size:22px;
+  cursor:pointer;
+  display:none;
+  z-index:900;
+}
+
+/* ANIMATION */
+
+.reveal{
+  opacity:0;
+  transform:translateY(25px);
+  transition:.7s ease;
+}
+
+.reveal.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+  .nav-link{padding:13px 9px;font-size:13px}
+  .beneficiary-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:760px){
+  .header-main{min-height:75px}
+  .brand img{width:52px;height:52px}
+  .brand-text h2{font-size:18px}
+  .brand-text p{font-size:10px}
+  .menu-toggle{display:block}
+  .main-nav{display:none}
+  .main-nav.open{display:block}
+  .nav-inner{display:block;width:100%}
+  .nav-item{border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-link{padding:13px 5%;justify-content:space-between}
+  .dropdown{
+    position:static;
+    box-shadow:none;
+    border-top:0;
+    display:none;
+    background:#0B233B;
+  }
+  .nav-item:hover .dropdown{display:none}
+  .nav-item.dropdown-open .dropdown{display:block}
+  .dropdown a{
+    color:#E3EDF4;
+    padding:11px 9%;
+    border-color:rgba(255,255,255,.08);
+  }
+  .section{padding:70px 0}
+  .page-hero{min-height:470px}
+  .hero-content{padding:75px 0}
+  .hero-content p{font-size:17px}
+  .intro-grid,.beekeeping-grid{grid-template-columns:1fr;gap:40px}
+  .intro-image img{height:340px}
+  .beekeeping-image img{height:330px}
+  .objectives-grid{grid-template-columns:1fr}
+  .approach-grid{grid-template-columns:1fr}
+  .outcomes-grid{grid-template-columns:1fr}
+  .programme-links{grid-template-columns:1fr}
+  .focus-item{grid-template-columns:55px 1fr;gap:15px}
+  .focus-icon{display:none}
+}
+
+@media(max-width:480px){
+  .brand{gap:8px}
+  .brand-text h2{font-size:16px}
+  .brand-text p{max-width:160px;line-height:1.2}
+  .header-actions{gap:7px}
+  .language-btn{padding:8px 9px;font-size:12px}
+  .hero-content h1{font-size:43px}
+  .hero-buttons .btn{width:100%}
+  .beneficiary-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .beneficiary{padding:18px 13px}
+  .beneficiary h3{font-size:17px}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{display:block}
+  .footer-bottom p{margin-bottom:7px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-main">
+
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="LITRIYODO Logo">
+      <div class="brand-text">
+        <h2>LITRIYODO</h2>
+        <p>Rooted in Education, Rising Through Opportunities</p>
+      </div>
+    </a>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageToggle">Chichewa</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+
+  </div>
+
+  <nav class="main-nav" id="mainNav">
+    <div class="container nav-inner">
+
+      <div class="nav-item">
+        <a href="index.html" class="nav-link">Homepage</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="about.html" class="nav-link">About LITRIYODO</a>
+      </div>
+
+      <div class="nav-item has-dropdown">
+        <a href="education.html" class="nav-link active">
+          Our Programmes <span class="dropdown-arrow">▼</span>
+        </a>
+        <div class="dropdown">
+          <a href="education.html">Education</a>
+          <a href="agriculture.html" class="current">Agriculture & Environment</a>
+          <a href="health.html">Health</a>
+          <a href="justice.html">Primary Justice</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="projects.html" class="nav-link">Projects & Impact</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="leadership.html" class="nav-link">Our Leadership</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="membership.html" class="nav-link">Membership</a>
+      </div>
+
+      <div class="nav-item has-dropdown">
+        <a href="volunteer.html" class="nav-link">
+          Get Involved <span class="dropdown-arrow">▼</span>
+        </a>
+        <div class="dropdown">
+          <a href="volunteer.html">Volunteer With Us</a>
+          <a href="partnerships.html">Partnerships & Support</a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <a href="news.html" class="nav-link">News & Publications</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="resources.html" class="nav-link">Governance & Resources</a>
+      </div>
+
+      <div class="nav-item">
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> &nbsp; / &nbsp;
+        <a href="education.html">Our Programmes</a> &nbsp; / &nbsp;
+        Agriculture & Environment
+      </div>
+
+      <div class="hero-tag"
+           data-en="SUSTAINABLE LIVELIHOODS & ENVIRONMENT"
+           data-ny="MOYO WOKHAZIKIKA NDI CHILENGEDWE">
+        SUSTAINABLE LIVELIHOODS & ENVIRONMENT
+      </div>
+
+      <h1 data-en="Growing Sustainable <span>Futures</span>" data-ny="Kukulitsa <span>Tsogolo Lokhazikika</span>">
+        Growing Sustainable <span>Futures</span>
+      </h1>
+
+      <p
+        data-en="We promote sustainable agriculture, youth enterprise, environmental awareness and conservation to support resilient communities and create opportunities for improved livelihoods."
+        data-ny="Timalimbikitsa ulimi wokhazikika, mabizinesi a achinyamata, kudziwa za chilengedwe ndi kasungidwe kake pofuna kuthandiza madera kukhala olimba komanso kukulitsa mwayi wa moyo wabwino.">
+        We promote sustainable agriculture, youth enterprise, environmental awareness and conservation to support resilient communities and create opportunities for improved livelihoods.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#our-focus" class="btn">Explore Our Focus Areas</a>
+        <a href="volunteer.html" class="btn btn-outline">Get Involved</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section">
+  <div class="container intro-grid">
+
+    <div class="intro-copy reveal">
+      <div class="section-label">AGRICULTURE & ENVIRONMENT PROGRAMME</div>
+
+      <h2 class="section-title">
+        Sustainable livelihoods, productive communities and a protected environment
+      </h2>
+
+      <p>
+        Agriculture and the environment are closely connected to the wellbeing and economic resilience of communities. Agriculture provides food, livelihoods and opportunities for enterprise, while a healthy environment supports the natural resources on which communities depend.
+      </p>
+
+      <p>
+        Through this programme, LITRIYODO seeks to promote sustainable agricultural practices, youth participation in agribusiness, beekeeping enterprises and environmental responsibility.
+      </p>
+
+      <p>
+        We recognise the importance of equipping communities with practical knowledge and skills that can support food production, income-generating opportunities and responsible management of natural resources.
+      </p>
+
+      <div class="quote-box">
+        "Sustainable development means improving livelihoods today while protecting the resources and opportunities that future generations will depend on."
+      </div>
+
+      <a href="#objectives" class="btn">Our Programme Objectives →</a>
+    </div>
+
+    <div class="intro-image reveal">
+      <img src="images/agriculture.jpg" alt="Sustainable agriculture and environment">
+      <div class="image-caption">
+        <strong>Grow Sustainably</strong>
+        <span>Supporting livelihoods while protecting our environment.</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section class="section objectives-section" id="objectives">
+  <div class="container">
+
+    <div class="section-label reveal">WHAT WE AIM TO ACHIEVE</div>
+    <h2 class="section-title reveal">Our programme objectives</h2>
+
+    <p class="section-description reveal">
+      Our interventions seek to strengthen agricultural knowledge, promote environmental stewardship and expand livelihood opportunities, especially among young people.
+    </p>
+
+    <div class="objectives-grid">
+
+      <div class="objective reveal">
+        <div class="objective-number">01</div>
+        <div>
+          <h3>Promote Sustainable Agriculture</h3>
+          <p>Encourage farming knowledge and practices that support productivity, responsible resource use and resilience to environmental challenges.</p>
+        </div>
+      </div>
+
+      <div class="objective reveal">
+        <div class="objective-number">02</div>
+        <div>
+          <h3>Empower Youth Through Enterprise</h3>
+          <p>Develop young people's understanding of beekeeping, agribusiness and other livelihood opportunities within the agricultural sector.</p>
+        </div>
+      </div>
+
+      <div class="objective reveal">
+        <div class="objective-number">03</div>
+        <div>
+          <h3>Strengthen Environmental Responsibility</h3>
+          <p>Promote awareness, conservation and community participation in protecting the natural environment.</p>
+        </div>
+      </div>
+
+      <div class="objective reveal">
+        <div class="objective-number">04</div>
+        <div>
+          <h3>Encourage Sustainable Income Opportunities</h3>
+          <p>Support knowledge and initiatives that can help communities and schools explore responsible income-generating activities.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOCUS AREAS -->
+<section class="section focus-section" id="our-focus">
+  <div class="container">
+
+    <div class="section-label reveal">OUR PROGRAMME COMPONENTS</div>
+    <h2 class="section-title reveal">Where we focus our efforts</h2>
+
+    <p class="section-description reveal">
+      We focus on five complementary areas that connect agricultural development, enterprise and environmental sustainability.
+    </p>
+
+    <div class="focus-list">
+
+      <div class="focus-item reveal">
+        <div class="focus-number">01</div>
+        <div>
+          <h3>Youth Beekeeping Enterprise Training</h3>
+
+          <p>
+            Beekeeping offers opportunities to develop entrepreneurial skills while recognising the importance of bees and pollinators to agriculture and biodiversity. We seek to equip young people with practical knowledge of beekeeping as a potential livelihood activity.
+          </p>
+
+          <ul>
+            <li>Introduction to beekeeping and its economic potential.</li>
+            <li>Basic knowledge of apiary establishment and management.</li>
+            <li>Bee health, colony care and responsible beekeeping practices.</li>
+            <li>Honey harvesting, handling, storage and quality awareness.</li>
+            <li>Introduction to value addition, marketing and enterprise management.</li>
+          </ul>
+        </div>
+        <div class="focus-icon">♧</div>
+      </div>
+
+      <div class="focus-item reveal">
+        <div class="focus-number">02</div>
+        <div>
+          <h3>Sustainable Farming Practices</h3>
+
+          <p>
+            We encourage farming approaches that improve productivity while protecting soil, water and other natural resources. Sustainable farming knowledge can help communities respond to changing environmental conditions.
+          </p>
+
+          <ul>
+            <li>Awareness of soil conservation and soil fertility.</li>
+            <li>Climate-smart agriculture education.</li>
+            <li>Water conservation and responsible water use.</li>
+            <li>Agroforestry and integrated farming awareness.</li>
+            <li>Appropriate and environmentally responsible farming practices.</li>
+          </ul>
+        </div>
+        <div class="focus-icon">♧</div>
+      </div>
+
+      <div class="focus-item reveal">
+        <div class="focus-number">03</div>
+        <div>
+          <h3>Environmental Awareness and Conservation</h3>
+
+          <p>
+            Environmental responsibility is essential for sustainable community development. We seek to encourage awareness and local action that contribute to protecting natural resources and promoting a healthier environment.
+          </p>
+
+          <ul>
+            <li>Environmental education and community awareness.</li>
+            <li>Tree planting and responsible tree management initiatives.</li>
+            <li>Biodiversity and ecosystem conservation awareness.</li>
+            <li>Protection of natural resources.</li>
+            <li>Climate change awareness and local adaptation practices.</li>
+          </ul>
+        </div>
+        <div class="focus-icon">🌱</div>
+      </div>
+
+      <div class="focus-item reveal">
+        <div class="focus-number">04</div>
+        <div>
+          <h3>School-Based Income-Generating Projects</h3>
+
+          <p>
+            Schools can become important spaces for practical learning and enterprise awareness. We aim to promote school-based initiatives that connect education, environmental responsibility and productive activities.
+          </p>
+
+          <ul>
+            <li>Introduction to school-based enterprise concepts.</li>
+            <li>Practical agricultural and environmental learning activities.</li>
+            <li>School gardening and other appropriate productive initiatives.</li>
+            <li>Basic financial literacy and enterprise awareness.</li>
+            <li>Encouraging responsible management of project resources.</li>
+          </ul>
+        </div>
+        <div class="focus-icon">▤</div>
+      </div>
+
+      <div class="focus-item reveal">
+        <div class="focus-number">05</div>
+        <div>
+          <h3>Agribusiness Training</h3>
+
+          <p>
+            Agricultural production can create opportunities beyond the farm. We seek to strengthen understanding of how agricultural activities can be organised as sustainable enterprises.
+          </p>
+
+          <ul>
+            <li>Introduction to agribusiness and entrepreneurship.</li>
+            <li>Basic business planning and record keeping.</li>
+            <li>Understanding agricultural markets and value chains.</li>
+            <li>Product quality, packaging and value addition awareness.</li>
+            <li>Financial literacy and responsible enterprise management.</li>
+          </ul>
+        </div>
+        <div class="focus-icon">↗</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BEEKEEPING FEATURE -->
+<section class="section beekeeping-section">
+  <div class="container beekeeping-grid">
+
+    <div class="beekeeping-image reveal">
+      <img src="images/beekeeping.jpg" alt="Beekeeping and honey production">
+    </div>
+
+    <div class="beekeeping-copy reveal">
+      <div class="section-label" style="color:#50D0C7">A LIVELIHOOD OPPORTUNITY</div>
+
+      <h2 class="section-title">Beekeeping: Connecting enterprise with conservation</h2>
+
+      <p>
+        Beekeeping is an important area of interest within our Agriculture and Environment Programme. It offers a practical opportunity to connect youth enterprise development with environmental conservation.
+      </p>
+
+      <p>
+        Bees play an important role in pollination and the functioning of ecosystems. Responsible beekeeping can also provide opportunities for honey production, value addition and small-scale enterprise development.
+      </p>
+
+      <p>
+        LITRIYODO seeks to promote knowledge and skills that help young people understand beekeeping as both a potential livelihood activity and a contribution to environmental stewardship.
+      </p>
+
+      <div class="beekeeping-points">
+        <div class="beekeeping-point">
+          <span>✓</span>
+          <p>Youth enterprise and practical skills development.</p>
+        </div>
+        <div class="beekeeping-point">
+          <span>✓</span>
+          <p>Responsible honey production and value addition awareness.</p>
+        </div>
+        <div class="beekeeping-point">
+          <span>✓</span>
+          <p>Recognition of the role of pollinators in ecosystems.</p>
+        </div>
+        <div class="beekeeping-point">
+          <span>✓</span>
+          <p>Environmental awareness and conservation.</p>
+        </div>
+      </div>
+
+      <a href="contact.html" class="btn">Discuss Collaboration →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- BENEFICIARIES -->
+<section class="section beneficiaries-section">
+  <div class="container">
+
+    <div class="section-label reveal">WHO WE SEEK TO SUPPORT</div>
+    <h2 class="section-title reveal">Our intended beneficiaries</h2>
+
+    <p class="section-description reveal">
+      Our programme seeks to create opportunities for individuals, institutions and communities that can benefit from sustainable agriculture, enterprise development and environmental education.
+    </p>
+
+    <div class="beneficiary-grid">
+
+      <div class="beneficiary reveal">
+        <span>01</span>
+        <h3>Young People</h3>
+        <p>Youth interested in acquiring practical agricultural, beekeeping, environmental and enterprise skills.</p>
+      </div>
+
+      <div class="beneficiary reveal">
+        <span>02</span>
+        <h3>Smallholder Farmers</h3>
+        <p>Farmers who can benefit from sustainable farming knowledge and environmental awareness.</p>
+      </div>
+
+      <div class="beneficiary reveal">
+        <span>03</span>
+        <h3>Schools and Learners</h3>
+        <p>Educational institutions and learners interested in practical agriculture and school-based enterprise activities.</p>
+      </div>
+
+      <div class="beneficiary reveal">
+        <span>04</span>
+        <h3>Communities</h3>
+        <p>Community groups and households seeking improved livelihood knowledge and environmental responsibility.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="section approach-section">
+  <div class="container">
+
+    <div class="section-label reveal">OUR IMPLEMENTATION APPROACH</div>
+    <h2 class="section-title reveal">How we approach sustainable development</h2>
+
+    <p class="section-description reveal">
+      We believe sustainable agricultural and environmental initiatives require practical knowledge, community ownership and responsible use of resources.
+    </p>
+
+    <div class="approach-grid">
+
+      <div class="approach-card reveal">
+        <h3>Practical Skills Development</h3>
+        <p>Encouraging learning opportunities that connect agricultural and environmental knowledge with practical application.</p>
+      </div>
+
+      <div class="approach-card reveal">
+        <h3>Community Participation</h3>
+        <p>Engaging local communities in identifying priorities and contributing to solutions that respond to their needs.</p>
+      </div>
+
+      <div class="approach-card reveal">
+        <h3>Youth Entrepreneurship</h3>
+        <p>Promoting entrepreneurial thinking and opportunities for young people within agriculture and related enterprises.</p>
+      </div>
+
+      <div class="approach-card reveal">
+        <h3>Environmental Responsibility</h3>
+        <p>Integrating conservation awareness and responsible natural resource management into development initiatives.</p>
+      </div>
+
+      <div class="approach-card reveal">
+        <h3>Partnership and Collaboration</h3>
+        <p>Working with relevant agricultural, environmental, educational and community stakeholders.</p>
+      </div>
+
+      <div class="approach-card reveal">
+        <h3>Monitoring and Learning</h3>
+        <p>Documenting progress, learning from implementation and using evidence to strengthen future programme activities.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPECTED CONTRIBUTION -->
+<section class="section outcomes-section">
+  <div class="container">
+
+    <div class="section-label reveal">THE CHANGE WE SEEK</div>
+    <h2 class="section-title reveal">Our intended contribution</h2>
+
+    <p class="section-description reveal">
+      Through this programme, we seek to contribute to stronger livelihood opportunities and greater environmental responsibility.
+    </p>
+
+    <div class="outcomes-grid">
+
+      <div class="outcome reveal">
+        <span>✓</span>
+        <p>Improved knowledge of sustainable agricultural practices.</p>
+      </div>
+
+      <div class="outcome reveal">
+        <span>✓</span>
+        <p>Increased youth awareness of beekeeping and agribusiness opportunities.</p>
+      </div>
+
+      <div class="outcome reveal">
+        <span>✓</span>
+        <p>Greater understanding of environmental conservation and biodiversity.</p>
+      </div>
+
+      <div class="outcome reveal">
+        <span>✓</span>
+        <p>Increased interest in school-based productive and learning activities.</p>
+      </div>
+
+      <div class="outcome reveal">
+        <span>✓</span>
+        <p>Strengthened understanding of agricultural enterprise and value addition.</p>
+      </div>
+
+      <div class="outcome reveal">
+        <span>✓</span>
+        <p>Improved community awareness of sustainable resource management.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PARTNERSHIPS -->
+<section class="section partners-section">
+  <div class="container reveal">
+
+    <div class="section-label">WORKING TOGETHER</div>
+    <h2 class="section-title">Partnerships for sustainable livelihoods</h2>
+
+    <p class="section-description">
+      We welcome collaboration with organisations and individuals who share our commitment to sustainable agriculture, youth empowerment and environmental protection.
+    </p>
+
+    <div class="partner-types">
+      <span>Agricultural Institutions</span>
+      <span>Environmental Organisations</span>
+      <span>Schools</span>
+      <span>Farmer Groups</span>
+      <span>Development Partners</span>
+      <span>Private Sector</span>
+      <span>Youth Organisations</span>
+      <span>Community Leaders</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- OTHER PROGRAMMES -->
+<section class="section other-programmes">
+  <div class="container">
+
+    <div class="section-label reveal">OUR OTHER PROGRAMMES</div>
+    <h2 class="section-title reveal">Explore our other development pillars</h2>
+
+    <p class="section-description reveal">
+      Our Agriculture and Environment Programme works alongside education, health and primary justice to support holistic community transformation.
+    </p>
+
+    <div class="programme-links">
+
+      <div class="programme-link reveal">
+        <h3>Education</h3>
+        <p>Promoting digital literacy, school libraries, reading culture and youth skills development.</p>
+        <a href="education.html">Explore Programme →</a>
+      </div>
+
+      <div class="programme-link reveal">
+        <h3>Health</h3>
+        <p>Encouraging health awareness, disease prevention, sanitation and community wellbeing.</p>
+        <a href="health.html">Explore Programme →</a>
+      </div>
+
+      <div class="programme-link reveal">
+        <h3>Primary Justice</h3>
+        <p>Promoting legal literacy, community rights, child protection and awareness.</p>
+        <a href="justice.html">Explore Programme →</a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container reveal">
+    <h2>Let's grow sustainable opportunities together</h2>
+
+    <p>
+      Join LITRIYODO in promoting responsible agriculture, empowering young people and protecting the environment for present and future generations.
+    </p>
+
+    <div class="hero-buttons" style="justify-content:center">
+      <a href="volunteer.html" class="btn">Volunteer With Us</a>
+      <a href="partnerships.html" class="btn btn-outline">Partner With Us</a>
+      <a href="contact.html" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-column">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="LITRIYODO Logo">
+          <strong>LITRIYODO</strong>
+        </div>
+
+        <p>Rooted in Education, Rising Through Opportunities.</p>
+
+        <p>
+          Working towards empowered, educated, healthy and resilient communities in Malawi.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="index.html">Homepage</a>
+        <a href="about.html">About LITRIYODO</a>
+        <a href="projects.html">Projects & Impact</a>
+        <a href="leadership.html">Our Leadership</a>
+        <a href="membership.html">Membership</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Our Programmes</h3>
+        <a href="education.html">Education</a>
+        <a href="agriculture.html">Agriculture & Environment</a>
+        <a href="health.html">Health</a>
+        <a href="justice.html">Primary Justice</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Get Involved</h3>
+        <a href="volunteer.html">Volunteer With Us</a>
+        <a href="partnerships.html">Partnerships & Support</a>
+        <a href="news.html">News & Publications</a>
+        <a href="resources.html">Governance & Resources</a>
+        <a href="contact.html">Contact Us</a>
+        <p>Zomba District, Malawi</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> LITRIYODO. All Rights Reserved.</p>
+      <p>Rooted in Education, Rising Through Opportunities.</p>
+    </div>
+
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+/* MOBILE NAVIGATION */
+const menuToggle = document.getElementById('menuToggle');
+const mainNav = document.getElementById('mainNav');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = mainNav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', isOpen);
+  menuToggle.innerHTML = isOpen ? '&times;' : '☰';
+});
+
+/* MOBILE PROGRAMME DROPDOWN */
+document.querySelectorAll('.has-dropdown > .nav-link').forEach(link => {
+  link.addEventListener('click', function(event) {
+    if (window.innerWidth <= 760) {
+      const parent = this.parentElement;
+      const isOpen = parent.classList.contains('dropdown-open');
+
+      if (!isOpen) {
+        event.preventDefault();
+
+        document.querySelectorAll('.nav-item.dropdown-open').forEach(item => {
+          item.classList.remove('dropdown-open');
+        });
+
+        parent.classList.add('dropdown-open');
+      }
+    }
+  });
+});
+
+/* CLOSE MENU AFTER SELECTING A PAGE */
+document.querySelectorAll('.nav-inner a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 760) {
+      const isDropdownTrigger = link.classList.contains('nav-link') &&
+                                link.parentElement.classList.contains('has-dropdown');
+
+      if (!isDropdownTrigger || link.parentElement.classList.contains('dropdown-open')) {
+        if (!link.classList.contains('nav-link')) {
+          mainNav.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.innerHTML = '☰';
+        }
+      }
+    }
+  });
+});
+
+/* LANGUAGE TOGGLE */
+let currentLanguage = 'en';
+const languageToggle = document.getElementById('languageToggle');
+
+languageToggle.addEventListener('click', () => {
+  currentLanguage = currentLanguage === 'en' ? 'ny' : 'en';
+
+  document.querySelectorAll('[data-en][data-ny]').forEach(element => {
+    element.innerHTML = element.getAttribute('data-' + currentLanguage);
+  });
+
+  languageToggle.textContent = currentLanguage === 'en' ? 'Chichewa' : 'English';
+  document.documentElement.lang = currentLanguage === 'en' ? 'en' : 'ny';
+});
+
+/* SCROLL REVEAL */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+
+/* BACK TO TOP */
+const backTop = document.getElementById('backTop');
+
+window.addEventListener('scroll', () => {
+  backTop.style.display = window.scrollY > 450 ? 'block' : 'none';
+});
+
+backTop.addEventListener('click', () => {
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+/* CURRENT YEAR */
+document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

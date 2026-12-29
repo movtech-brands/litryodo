@@ -1,0 +1,1878 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102B46">
+
+<title>Health Programme | LITRIYODO</title>
+
+<meta name="description" content="Explore LITRIYODO's Health Programme, promoting community health awareness, disease prevention, mental wellbeing, sanitation and hygiene in Malawi.">
+
+<style>
+:root {
+    --navy: #102B46;
+    --dark: #091B30;
+    --teal: #12A6A0;
+    --teal-dark: #087F7A;
+    --light: #F2F7FA;
+    --white: #FFFFFF;
+    --text: #526477;
+    --border: #E2EAF0;
+    --shadow: 0 15px 40px rgba(16,43,70,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: Cambria, Georgia, serif;
+    color: var(--navy);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 3px 18px rgba(16,43,70,.07);
+}
+
+.top-header {
+    min-height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.brand img {
+    width: 57px;
+    height: 57px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--navy);
+    line-height: 1.2;
+}
+
+.brand-tagline {
+    font-size: 12px;
+    color: var(--teal-dark);
+    margin-top: 4px;
+    font-style: italic;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.language-toggle {
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--navy);
+    border-radius: 30px;
+    padding: 9px 15px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.language-toggle:hover {
+    background: var(--teal);
+    color: white;
+    border-color: var(--teal);
+}
+
+.menu-toggle {
+    display: none;
+    background: var(--navy);
+    color: white;
+    border: none;
+    width: 43px;
+    height: 43px;
+    border-radius: 8px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--navy);
+    color: white;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 3px;
+}
+
+.nav-list > li {
+    position: relative;
+}
+
+.nav-list > li > a,
+.nav-list > li > button {
+    display: block;
+    padding: 14px 13px;
+    color: white;
+    font-size: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .25s;
+}
+
+.nav-list > li:hover > a,
+.nav-list > li:hover > button,
+.nav-list > li > a.active {
+    background: var(--teal-dark);
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 235px;
+    background: white;
+    box-shadow: var(--shadow);
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+    z-index: 20;
+}
+
+.dropdown a {
+    display: block;
+    color: var(--navy);
+    padding: 12px 17px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    transition: .25s;
+}
+
+.dropdown a:hover,
+.dropdown a.active {
+    background: #EAF7F6;
+    color: var(--teal-dark);
+    padding-left: 23px;
+}
+
+.nav-list li:hover .dropdown,
+.nav-list li:focus-within .dropdown {
+    display: block;
+}
+
+.dropdown-arrow {
+    font-size: 11px;
+    margin-left: 4px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(9,27,48,.94), rgba(9,27,48,.75), rgba(9,27,48,.32)),
+        url("images/health.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 760px;
+    color: white;
+    padding: 90px 0;
+    position: relative;
+    z-index: 2;
+    animation: slideUp .9s ease both;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #8DE3D9;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 17px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 35px;
+    height: 2px;
+    background: var(--teal);
+}
+
+.hero h1 {
+    font-size: clamp(39px, 6vw, 66px);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #62D4C9;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #E2EAF0;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background: var(--teal);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--teal-dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,.7);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* INTRODUCTION */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-light {
+    background: var(--light);
+}
+
+.section-heading {
+    max-width: 720px;
+    margin-bottom: 42px;
+}
+
+.section-label {
+    color: var(--teal-dark);
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 16px;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.intro-image {
+    position: relative;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(9,27,48,.88);
+    color: white;
+    padding: 15px 18px;
+    border-left: 4px solid var(--teal);
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.intro-content h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    color: var(--text);
+    margin-bottom: 17px;
+}
+
+.check-list {
+    list-style: none;
+    margin-top: 22px;
+}
+
+.check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 13px;
+    color: var(--navy);
+}
+
+.check-list li span {
+    color: var(--teal-dark);
+    font-weight: bold;
+    font-size: 19px;
+}
+
+/* OBJECTIVES */
+
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.objective-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 27px 22px;
+    transition: .35s;
+}
+
+.objective-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: var(--teal);
+}
+
+.objective-number {
+    width: 43px;
+    height: 43px;
+    background: #DDF5F1;
+    color: var(--teal-dark);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 19px;
+}
+
+.objective-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.objective-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* FOCUS AREAS */
+
+.focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.focus-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 22px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.focus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.focus-card img {
+    width: 150px;
+    height: 100%;
+    min-height: 190px;
+    object-fit: cover;
+}
+
+.focus-content {
+    padding: 21px 18px 21px 0;
+}
+
+.focus-content h3 {
+    font-size: 20px;
+    margin-bottom: 9px;
+}
+
+.focus-content p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.focus-number {
+    color: var(--teal-dark);
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+    display: block;
+}
+
+/* WELLBEING FEATURE */
+
+.feature-section {
+    background: var(--navy);
+    color: white;
+    overflow: hidden;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.feature-content .section-label {
+    color: #70D8CE;
+}
+
+.feature-content h2 {
+    font-size: clamp(29px, 4vw, 40px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.feature-content p {
+    color: #D5E1EA;
+    margin-bottom: 17px;
+}
+
+.feature-list {
+    list-style: none;
+    margin-top: 22px;
+}
+
+.feature-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,.14);
+    color: #E7F1F5;
+}
+
+.feature-list li::before {
+    content: "✓";
+    color: #70D8CE;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* BENEFICIARIES */
+
+.beneficiary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.beneficiary-card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 9px;
+    border-top: 3px solid var(--teal);
+    box-shadow: 0 8px 25px rgba(16,43,70,.05);
+}
+
+.beneficiary-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.beneficiary-card p {
+    font-size: 14px;
+    color: var(--text);
+}
+
+/* IMPLEMENTATION */
+
+.implementation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.implementation-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.implementation-card .step {
+    color: var(--teal-dark);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.implementation-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.implementation-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* PARTNERSHIPS */
+
+.partnership-box {
+    background: #E5F5F3;
+    padding: 42px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.partnership-box h2 {
+    font-size: 31px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.partnership-box p {
+    color: var(--text);
+}
+
+.partner-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.partner-types div {
+    background: white;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    border-left: 3px solid var(--teal);
+}
+
+/* OTHER PROGRAMMES */
+
+.programme-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.programme-link {
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.programme-link:hover {
+    border-color: var(--teal);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.programme-link h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+}
+
+.programme-link p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.programme-link a {
+    color: var(--teal-dark);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* CTA */
+
+.cta {
+    padding: 85px 0;
+    text-align: center;
+    background:
+        linear-gradient(rgba(9,27,48,.91), rgba(9,27,48,.91)),
+        url("images/health.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.cta h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #D9E4EC;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.footer-brand img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.footer-brand strong {
+    font-size: 19px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 17px;
+    color: #76DAD1;
+}
+
+.footer-column p,
+.footer-column a {
+    color: #C6D3DF;
+    font-size: 14px;
+}
+
+.footer-column a {
+    display: block;
+    margin-bottom: 10px;
+    transition: .2s;
+}
+
+.footer-column a:hover {
+    color: white;
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.14);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #AABAC8;
+    font-size: 13px;
+    flex-wrap: wrap;
+}
+
+/* BACK TO TOP */
+
+.back-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    background: var(--teal);
+    color: white;
+    border-radius: 50%;
+    font-size: 21px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    z-index: 900;
+}
+
+.back-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .75s ease, transform .75s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .nav-list > li > a,
+    .nav-list > li > button {
+        padding: 13px 8px;
+        font-size: 12px;
+    }
+
+    .objectives-grid,
+    .beneficiary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    .top-header {
+        min-height: 73px;
+    }
+
+    .brand img {
+        width: 47px;
+        height: 47px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .brand-tagline {
+        font-size: 10px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .navbar.open {
+        display: block;
+    }
+
+    .nav-list {
+        display: block;
+        padding: 8px 0 15px;
+    }
+
+    .nav-list > li {
+        width: 100%;
+    }
+
+    .nav-list > li > a,
+    .nav-list > li > button {
+        width: 100%;
+        text-align: left;
+        padding: 13px 20px;
+        font-size: 15px;
+    }
+
+    .dropdown {
+        position: static;
+        width: 100%;
+        min-width: 0;
+        box-shadow: none;
+        border-radius: 0;
+        background: #0C2944;
+    }
+
+    .dropdown a {
+        color: white;
+        border-bottom-color: rgba(255,255,255,.1);
+        padding-left: 38px;
+    }
+
+    .dropdown a:hover,
+    .dropdown a.active {
+        color: white;
+        background: var(--teal-dark);
+        padding-left: 43px;
+    }
+
+    .nav-list li.open .dropdown {
+        display: block;
+    }
+
+    .hero {
+        min-height: 440px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .intro-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .intro-image img,
+    .feature-image img {
+        height: 300px;
+    }
+
+    .focus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .implementation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .partnership-box {
+        grid-template-columns: 1fr;
+        padding: 28px;
+    }
+
+    .programme-links {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-actions {
+        gap: 8px;
+    }
+
+    .language-toggle {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .brand-tagline {
+        font-size: 9px;
+    }
+
+    .objectives-grid,
+    .beneficiary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .focus-card {
+        grid-template-columns: 105px 1fr;
+        gap: 13px;
+    }
+
+    .focus-card img {
+        width: 105px;
+        min-height: 190px;
+    }
+
+    .focus-content {
+        padding: 17px 12px 17px 0;
+    }
+
+    .focus-content h3 {
+        font-size: 17px;
+    }
+
+    .partner-types {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        display: block;
+        text-align: center;
+    }
+
+    .footer-bottom p {
+        margin-bottom: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container top-header">
+
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="LITRIYODO Logo">
+            <div>
+                <div class="brand-name">LITRIYODO</div>
+                <div class="brand-tagline">Rooted in Education, Rising Through Opportunities</div>
+            </div>
+        </a>
+
+        <div class="header-actions">
+            <button class="language-toggle" id="languageToggle" type="button">
+                Chichewa
+            </button>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <ul class="nav-list">
+
+            <li><a href="index.html" data-en="Home" data-ny="Kunyumba">Home</a></li>
+
+            <li><a href="about.html" data-en="About Us" data-ny="Zokhudza Ife">About Us</a></li>
+
+            <li>
+                <button type="button" class="dropdown-toggle"
+                        data-en="Our Programmes" data-ny="Mapulogalamu Athu">
+                    Our Programmes <span class="dropdown-arrow">▼</span>
+                </button>
+
+                <div class="dropdown">
+                    <a href="education.html">Education</a>
+                    <a href="agriculture.html">Agriculture & Environment</a>
+                    <a href="health.html" class="active">Health</a>
+                    <a href="justice.html">Primary Justice</a>
+                </div>
+            </li>
+
+            <li><a href="projects.html" data-en="Projects & Impact" data-ny="Ntchito ndi Zotsatira">Projects & Impact</a></li>
+
+            <li><a href="leadership.html" data-en="Leadership" data-ny="Atsogoleri">Leadership</a></li>
+
+            <li><a href="membership.html" data-en="Membership" data-ny="Umembala">Membership</a></li>
+
+            <li>
+                <button type="button" class="dropdown-toggle"
+                        data-en="Get Involved" data-ny="Tengani Mbali">
+                    Get Involved <span class="dropdown-arrow">▼</span>
+                </button>
+
+                <div class="dropdown">
+                    <a href="volunteer.html">Volunteer With Us</a>
+                    <a href="partnerships.html">Partnerships & Support</a>
+                </div>
+            </li>
+
+            <li><a href="news.html" data-en="News" data-ny="Nkhani">News</a></li>
+
+            <li><a href="resources.html" data-en="Resources" data-ny="Zikalata">Resources</a></li>
+
+            <li><a href="contact.html" data-en="Contact" data-ny="Lumikizanani">Contact</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="eyebrow"
+                 data-en="Our Thematic Programme"
+                 data-ny="Gawo Lathu la Ntchito">
+                Our Thematic Programme
+            </div>
+
+            <h1 data-en="Health, Wellbeing &amp; Healthy Communities"
+                data-ny="Thanzi, Umoyo Wabwino ndi Madera Athanzi">
+                Health, Wellbeing &amp; <span>Healthy Communities</span>
+            </h1>
+
+            <p data-en="Promoting informed communities, disease prevention, mental wellbeing, sanitation and healthy living through awareness, education and community participation."
+               data-ny="Kulimbikitsa madera odziwa zaumoyo, kupewa matenda, thanzi la m'maganizo, ukhondo ndi moyo wathanzi kudzera mu chidziwitso ndi kutenga nawo mbali kwa anthu.">
+                Promoting informed communities, disease prevention, mental wellbeing, sanitation and healthy living through awareness, education and community participation.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#focus-areas" class="btn btn-primary"
+                   data-en="Explore Health Activities"
+                   data-ny="Onani Ntchito za Zaumoyo">
+                    Explore Health Activities
+                </a>
+
+                <a href="contact.html" class="btn btn-outline"
+                   data-en="Work With Us"
+                   data-ny="Gwirizanani Nafe">
+                    Work With Us
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+    <div class="container intro-grid">
+
+        <div class="intro-image reveal">
+            <img src="images/health.jpg" alt="Community health awareness and wellbeing">
+            <div class="image-caption">
+                Building healthier communities through knowledge, prevention and participation.
+            </div>
+        </div>
+
+        <div class="intro-content reveal">
+
+            <div class="section-label">Our Health Programme</div>
+
+            <h2>Healthy People. Stronger Communities. Better Futures.</h2>
+
+            <p>
+                LITRIYODO recognises that good health is essential for education,
+                productivity, dignity and sustainable community development.
+                Communities need access to reliable health information and the
+                knowledge to make informed decisions about their wellbeing.
+            </p>
+
+            <p>
+                Through its Health Programme, the organisation seeks to promote
+                community awareness, encourage disease prevention, support
+                mental wellbeing and strengthen sanitation and hygiene practices.
+            </p>
+
+            <p>
+                The programme takes an education-centred and community-based
+                approach, encouraging individuals, families, young people and
+                local stakeholders to participate in building healthier communities.
+            </p>
+
+            <ul class="check-list">
+                <li><span>✓</span> Community health awareness and education</li>
+                <li><span>✓</span> HIV/AIDS and disease prevention</li>
+                <li><span>✓</span> Mental health and psychosocial support awareness</li>
+                <li><span>✓</span> Sanitation and hygiene promotion</li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OBJECTIVES -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Programme Direction</div>
+            <h2>Our Health Programme Objectives</h2>
+            <p>
+                We aim to strengthen health knowledge and encourage positive
+                behaviours that contribute to healthier individuals, households
+                and communities.
+            </p>
+        </div>
+
+        <div class="objectives-grid">
+
+            <div class="objective-card reveal">
+                <div class="objective-number">01</div>
+                <h3>Improve Health Awareness</h3>
+                <p>
+                    Promote access to understandable and reliable health
+                    information through community education and awareness.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">02</div>
+                <h3>Encourage Disease Prevention</h3>
+                <p>
+                    Strengthen knowledge about HIV/AIDS, communicable diseases
+                    and preventive health practices.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">03</div>
+                <h3>Promote Mental Wellbeing</h3>
+                <p>
+                    Encourage understanding of mental health, reduce stigma
+                    and promote supportive community environments.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">04</div>
+                <h3>Strengthen Hygiene Practices</h3>
+                <p>
+                    Promote sanitation, personal hygiene and safe household
+                    and community practices.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOCUS AREAS -->
+
+<section class="section" id="focus-areas">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">What We Focus On</div>
+            <h2>Our Four Health Focus Areas</h2>
+            <p>
+                The programme is organised around four complementary areas
+                designed to address important community health and wellbeing needs.
+            </p>
+        </div>
+
+        <div class="focus-grid">
+
+            <div class="focus-card reveal">
+                <img src="images/community-health.jpg"
+                     alt="Community health education">
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 01</span>
+                    <h3>Community Health Awareness</h3>
+                    <p>
+                        Promoting health education on common health concerns,
+                        healthy lifestyles, informed decision-making and
+                        responsible health-seeking behaviour.
+                    </p>
+                </div>
+            </div>
+
+            <div class="focus-card reveal">
+                <img src="images/disease-prevention.jpg"
+                     alt="Disease prevention awareness">
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 02</span>
+                    <h3>HIV/AIDS &amp; Disease Prevention</h3>
+                    <p>
+                        Supporting awareness and education on HIV/AIDS,
+                        prevention, stigma reduction and other communicable
+                        disease prevention measures.
+                    </p>
+                </div>
+            </div>
+
+            <div class="focus-card reveal">
+                <img src="images/mental-health.jpg"
+                     alt="Mental health and psychosocial wellbeing">
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 03</span>
+                    <h3>Mental Health &amp; Psychosocial Support</h3>
+                    <p>
+                        Encouraging mental health awareness, emotional
+                        wellbeing, supportive relationships, stigma reduction
+                        and appropriate referral to qualified services.
+                    </p>
+                </div>
+            </div>
+
+            <div class="focus-card reveal">
+                <img src="images/sanitation.jpg"
+                     alt="Sanitation and hygiene promotion">
+                <div class="focus-content">
+                    <span class="focus-number">FOCUS AREA 04</span>
+                    <h3>Sanitation &amp; Hygiene Promotion</h3>
+                    <p>
+                        Promoting personal hygiene, handwashing, safe water
+                        practices, proper sanitation and cleaner community
+                        environments.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- MENTAL HEALTH FEATURE -->
+
+<section class="section feature-section">
+    <div class="container feature-grid">
+
+        <div class="feature-image reveal">
+            <img src="images/mental-health.jpg"
+                 alt="Mental wellbeing and community support">
+        </div>
+
+        <div class="feature-content reveal">
+
+            <div class="section-label">A Holistic Approach to Health</div>
+
+            <h2>Mental Wellbeing Matters Too.</h2>
+
+            <p>
+                Health is not only about physical wellbeing. Mental and
+                emotional wellbeing are also important parts of a healthy life.
+            </p>
+
+            <p>
+                LITRIYODO seeks to encourage communities where people can
+                discuss mental health without stigma, recognise when support
+                may be needed and understand where appropriate professional
+                assistance can be accessed.
+            </p>
+
+            <ul class="feature-list">
+                <li>Promoting mental health awareness and understanding.</li>
+                <li>Encouraging supportive families and communities.</li>
+                <li>Reducing stigma and harmful misconceptions.</li>
+                <li>Promoting appropriate referral to qualified service providers.</li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- BENEFICIARIES -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Who We Seek to Reach</div>
+            <h2>Communities at the Centre of Our Work</h2>
+            <p>
+                Health promotion is most effective when individuals,
+                households and community structures are actively involved.
+            </p>
+        </div>
+
+        <div class="beneficiary-grid">
+
+            <div class="beneficiary-card reveal">
+                <h3>Young People</h3>
+                <p>
+                    Supporting young people with relevant health information,
+                    prevention awareness and wellbeing education.
+                </p>
+            </div>
+
+            <div class="beneficiary-card reveal">
+                <h3>Women &amp; Men</h3>
+                <p>
+                    Encouraging informed health decisions and positive
+                    practices within households and communities.
+                </p>
+            </div>
+
+            <div class="beneficiary-card reveal">
+                <h3>Families &amp; Households</h3>
+                <p>
+                    Promoting healthier homes through sanitation, hygiene
+                    and disease prevention awareness.
+                </p>
+            </div>
+
+            <div class="beneficiary-card reveal">
+                <h3>Community Structures</h3>
+                <p>
+                    Engaging local leaders, community groups and relevant
+                    stakeholders in health promotion.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- IMPLEMENTATION -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">How We Work</div>
+            <h2>Our Implementation Approach</h2>
+            <p>
+                We seek to work collaboratively, responsibly and in ways
+                that respond to the needs and priorities of local communities.
+            </p>
+        </div>
+
+        <div class="implementation-grid">
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 01</div>
+                <h3>Community Engagement</h3>
+                <p>
+                    Engage local leaders, community members and relevant
+                    stakeholders to understand health information needs
+                    and identify programme priorities.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 02</div>
+                <h3>Education &amp; Awareness</h3>
+                <p>
+                    Facilitate appropriate health education and awareness
+                    activities using accessible information and community
+                    participation.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 03</div>
+                <h3>Collaboration &amp; Referrals</h3>
+                <p>
+                    Work with qualified health professionals and relevant
+                    institutions, including referral to appropriate services
+                    where specialised support is needed.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 04</div>
+                <h3>Participation &amp; Inclusion</h3>
+                <p>
+                    Encourage participation by young people, women, men,
+                    families and groups who may face barriers to accessing
+                    health information.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 05</div>
+                <h3>Monitoring &amp; Learning</h3>
+                <p>
+                    Document programme activities, gather feedback and
+                    assess progress to strengthen future implementation.
+                </p>
+            </div>
+
+            <div class="implementation-card reveal">
+                <div class="step">STEP 06</div>
+                <h3>Responsible Practice</h3>
+                <p>
+                    Promote confidentiality, dignity, safeguarding and
+                    respect for individual rights throughout programme
+                    activities.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- HEALTH SAFEGUARDING -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Our Commitment</div>
+            <h2>Responsible, Respectful &amp; Inclusive Health Promotion</h2>
+            <p>
+                Health-related activities must protect the dignity, privacy
+                and wellbeing of the people and communities involved.
+            </p>
+        </div>
+
+        <div class="focus-grid">
+
+            <div class="objective-card reveal">
+                <div class="objective-number">01</div>
+                <h3>Confidentiality</h3>
+                <p>
+                    Respect personal information and protect the privacy
+                    of individuals participating in health-related activities.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">02</div>
+                <h3>Non-discrimination</h3>
+                <p>
+                    Promote respectful participation without stigma,
+                    discrimination or exclusion.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">03</div>
+                <h3>Qualified Support</h3>
+                <p>
+                    Recognise the limits of community awareness work and
+                    encourage access to qualified health professionals
+                    for diagnosis, treatment and specialised care.
+                </p>
+            </div>
+
+            <div class="objective-card reveal">
+                <div class="objective-number">04</div>
+                <h3>Safeguarding</h3>
+                <p>
+                    Uphold the safety, dignity and rights of children,
+                    vulnerable people and all programme participants.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PARTNERSHIPS -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="partnership-box reveal">
+
+            <div>
+                <div class="section-label">Working Together</div>
+
+                <h2>Partnerships for Healthier Communities</h2>
+
+                <p>
+                    Sustainable health promotion requires collaboration.
+                    LITRIYODO seeks to work with relevant health institutions,
+                    community structures, civil society organisations,
+                    development partners and other stakeholders to strengthen
+                    community health awareness and wellbeing.
+                </p>
+
+                <p style="margin-top:15px;">
+                    We welcome partnerships that contribute technical
+                    expertise, resources, training, information and
+                    opportunities for community participation.
+                </p>
+            </div>
+
+            <div class="partner-types">
+                <div>Health Institutions</div>
+                <div>Community Leaders</div>
+                <div>Civil Society Organisations</div>
+                <div>Development Partners</div>
+                <div>Schools &amp; Youth Groups</div>
+                <div>Professional Health Workers</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- OTHER PROGRAMMES -->
+
+<section class="section section-light">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Our Integrated Approach</div>
+            <h2>Health Is Part of a Bigger Development Vision</h2>
+            <p>
+                Our four thematic programmes complement one another to
+                promote sustainable community transformation.
+            </p>
+        </div>
+
+        <div class="programme-links">
+
+            <div class="programme-link reveal">
+                <h3>Education</h3>
+                <p>
+                    Promoting literacy, digital skills, school libraries
+                    and youth development.
+                </p>
+                <a href="education.html">Explore Education →</a>
+            </div>
+
+            <div class="programme-link reveal">
+                <h3>Agriculture &amp; Environment</h3>
+                <p>
+                    Encouraging sustainable farming, beekeeping,
+                    agribusiness and environmental responsibility.
+                </p>
+                <a href="agriculture.html">Explore Agriculture →</a>
+            </div>
+
+            <div class="programme-link reveal">
+                <h3>Primary Justice</h3>
+                <p>
+                    Promoting legal awareness, child protection,
+                    human rights and community justice education.
+                </p>
+                <a href="justice.html">Explore Primary Justice →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+    <div class="container reveal">
+
+        <div class="section-label">Be Part of the Change</div>
+
+        <h2>Let's Build Healthier Communities Together.</h2>
+
+        <p>
+            Your skills, knowledge, partnership or support can help strengthen
+            community awareness and promote healthier, more informed societies.
+        </p>
+
+        <div class="hero-buttons" style="justify-content:center;">
+            <a href="volunteer.html" class="btn btn-primary">
+                Volunteer With Us
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+                Contact LITRIYODO
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="LITRIYODO Logo">
+                    <strong>LITRIYODO</strong>
+                </div>
+
+                <p>
+                    Lisan jala Transformative and Innovative Youth Development
+                    Organisation is committed to community transformation
+                    through education-centred development initiatives.
+                </p>
+
+                <p style="margin-top:15px; color:#76DAD1; font-style:italic;">
+                    Rooted in Education, Rising Through Opportunities.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Homepage</a>
+                <a href="about.html">About Us</a>
+                <a href="projects.html">Projects &amp; Impact</a>
+                <a href="leadership.html">Our Leadership</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Our Programmes</h3>
+                <a href="education.html">Education</a>
+                <a href="agriculture.html">Agriculture &amp; Environment</a>
+                <a href="health.html">Health</a>
+                <a href="justice.html">Primary Justice</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Get Involved</h3>
+                <a href="volunteer.html">Volunteer With Us</a>
+                <a href="partnerships.html">Partnerships &amp; Support</a>
+                <a href="membership.html">Become a Member</a>
+                <a href="resources.html">Governance &amp; Resources</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> LITRIYODO. All Rights Reserved.</p>
+            <p>Zomba District, Malawi</p>
+        </div>
+
+    </div>
+</footer>
+
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+
+<script>
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.getElementById("navbar");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navbar.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.innerHTML = isOpen ? "×" : "☰";
+});
+
+/* MOBILE DROPDOWNS */
+
+document.querySelectorAll(".dropdown-toggle").forEach(button => {
+    button.addEventListener("click", function () {
+        if (window.innerWidth <= 760) {
+            const parent = this.parentElement;
+            parent.classList.toggle("open");
+        }
+    });
+});
+
+/* CLOSE MOBILE MENU AFTER NAVIGATION */
+
+document.querySelectorAll(".nav-list a").forEach(link => {
+    link.addEventListener("click", function () {
+        if (window.innerWidth <= 760) {
+            navbar.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.innerHTML = "☰";
+        }
+    });
+});
+
+/* LANGUAGE SWITCHING */
+
+let currentLanguage = "en";
+
+const languageToggle = document.getElementById("languageToggle");
+
+function changeLanguage(language) {
+    document.querySelectorAll("[data-en]").forEach(element => {
+        const translation = element.getAttribute(
+            language === "en" ? "data-en" : "data-ny"
+        );
+
+        if (translation !== null) {
+            element.textContent = translation;
+        }
+    });
+
+    currentLanguage = language;
+
+    languageToggle.textContent =
+        language === "en" ? "Chichewa" : "English";
+
+    document.documentElement.lang =
+        language === "en" ? "en" : "ny";
+}
+
+languageToggle.addEventListener("click", function () {
+    changeLanguage(currentLanguage === "en" ? "ny" : "en");
+});
+
+/* SCROLL REVEAL ANIMATIONS */
+
+const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    revealObserver.observe(element);
+});
+
+/* BACK TO TOP */
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 450) {
+        backTop.classList.add("show");
+    } else {
+        backTop.classList.remove("show");
+    }
+});
+
+backTop.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+/* FOOTER YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
